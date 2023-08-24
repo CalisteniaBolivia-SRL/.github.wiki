@@ -7,7 +7,9 @@
 
 
 2. Verificar que los paquetes vendidos por QR fueron sido exitosos.
-- EN PROGRESO
+- 14/08: Iniciamos la venta por la app.
+- 15/08: Registre los paquetes de 12 personas que fallaron el dia de ayer.
+
 
 
 ## Septiembre 2023
