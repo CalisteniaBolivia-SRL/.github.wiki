@@ -15,6 +15,8 @@ Tras un análisis **detallado**, observé que al intentar llevar a cabo registro
 - 14/08: Iniciamos la venta por la app.
 - 15/08: Registre los paquetes de 12 personas que fallaron el dia de ayer.
 
+Se estableció el estado de los paquetes de pruebas en 
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/8cc6b5e6-99b5-453c-b7b0-af3acb73e259)
 
 
 ## Septiembre 2023
