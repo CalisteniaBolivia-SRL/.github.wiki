@@ -24,3 +24,14 @@ Es por esto que podriamos optar por minimo 2 de:
 - Cotas
 - Axes
 
+## Firewall
+
+ Un firewall es un sistema de seguridad que monitorea y controla el tráfico de red entrante y saliente en función de políticas y reglas de seguridad determinadas. Puede ser hardware o software. Su función principal es establecer una barrera entre una red interna de confianza y redes externas no confiables, como Internet.
+
+En este firewall se conectan de entrada los diferentes proveedores de internet para luego ditribuirlos por la red.
+
+En nuestro caso el firewall es necesario para la conexion de (VPN IPSEC IKEV2) con el banco ganadero.
+
+![how-vpn-works-blog](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/4617111b-bc46-405d-ab38-2ef10a20936e)
+
+
