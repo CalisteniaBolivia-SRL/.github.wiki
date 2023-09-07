@@ -71,5 +71,12 @@ Este server necesita minimamente:
 - 32 Gb de ram
 - Disco Duro SSD 200Gb+
 
+## Servidor NAS
+
+Un NAS, que significa "Network Attached Storage" (Almacenamiento Conectado a la Red, en español), es un dispositivo diseñado principalmente para almacenar datos y permitir que los usuarios accedan a esos datos a través de una red. Un NAS es esencialmente una combinación de hardware y software que proporciona almacenamiento y servicios de administración de archivos en una red local (LAN).
+
+![Dura-OmniStreamsTrayless](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/c084758a-926b-4d34-abbc-7dd18774aea3)
+
+Este server almacenara los videos de los usuarios.
 
 
