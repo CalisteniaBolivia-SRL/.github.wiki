@@ -14,6 +14,9 @@ Antes que nada es necesario que las paginas web de las computadoras y aplicacion
 
 Se recomienda colocar dos Proveedores de intenernet (Que no compartan banda) por si una falla el otro continua, para garantizar la alta disponibilidad de nuestro datacenter.
 
+![imagen-52](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/9ec011f9-7db6-44eb-9502-b94ef0a3e2e4)
+
+
 Es por esto que podriamos optar por minimo 2 de:
 
 - Tigo
