@@ -50,3 +50,26 @@ Este server necesita minimamente:
 
 ## Server Backend
 
+Este server procesa los diferentes microservicios y base de datos que utilizan los sistemas.
+
+![server](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/085e2a1a-9e8b-4669-941a-7d8e57d755f0)
+
+Este server necesita minimamente:
+- Procesador Xeon.
+- 64 Gb de ram
+- Disco Duro HDD 2Tb
+
+## Server banco ganadero
+
+Este server procesa el microservicio y la base de datos que utilizan la integracion con el banco ganadero.
+
+![images](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/43203b9c-0f97-4372-9041-a6b4234781ac)
+
+
+Este server necesita minimamente:
+- Procesador Xeon.
+- 32 Gb de ram
+- Disco Duro SSD 200Gb+
+
+
+
