@@ -30,8 +30,18 @@ Es por esto que podriamos optar por minimo 2 de:
 
 En este firewall se conectan de entrada los diferentes proveedores de internet para luego ditribuirlos por la red.
 
+![how-vpn-works-blog](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/4617111b-bc46-405d-ab38-2ef10a20936e)
+
 En nuestro caso el firewall es necesario para la conexion de (VPN IPSEC IKEV2) con el banco ganadero.
 
-![how-vpn-works-blog](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/4617111b-bc46-405d-ab38-2ef10a20936e)
+## Server Nginx
+
+Este es un servidor independiente, que es donde redireccionamos todo el trafico  que llega a nuestro firewall a ños puertos asignados.
+
+![images](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/a6bc4e8c-d578-46cd-aceb-7b7a2bd2d565)
+
+El nginx funciona como proxi inverso para redireccionar nuestras peticiones http a los diferentes servidores de la red.
+
+## 
 
 
