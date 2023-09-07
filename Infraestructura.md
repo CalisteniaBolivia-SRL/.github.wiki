@@ -42,6 +42,11 @@ Este es un servidor independiente, que es donde redireccionamos todo el trafico 
 
 El nginx funciona como proxi inverso para redireccionar nuestras peticiones http a los diferentes servidores de la red.
 
-## 
+Este server necesita minimamente:
+- Procesador Xeon.
+- 16 Gb de ram
+- Disco Duro SSD 100+Gb
 
+
+## Server Backend
 
