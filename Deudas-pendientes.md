@@ -3,9 +3,19 @@
 ## Mensualidades
 |fecha|monto|estado|
 |-----|-----|-----|
-|2023 Octubre 10| $ 300|❌|
-|2023 Noviembre 10| $ 300|❌|
+|10/10/2023| $us 300|❌|
+|10/11/2023| $us 300|❌|
 
+
+## Molinetes
+|fecha|monto|estado|
+|-----|-----|-----|
+|16/05/2022| Bs. 4.000|✅|
+|30/06/2022| Bs. 5.000|✅|
+|01/07/2022| Bs. 5.000|✅|
+|11/07/2022| Bs. 5.000|✅|
+|S/F| Bs. 10.000|✅|
+|DEUDA| Bs. 8.300|❌|
 
 ## Red Social
 |fecha|monto|estado|
