@@ -18,5 +18,5 @@
 ## Contabilidad
 |fecha|monto|estado|
 |-----|-----|-----|
-|2023 Octubre| $ 300|❌|
-|2023 Noviembre| $ 300|❌|
+|03/02/2023| Bs. 8.700|✅|
+|DEUDA| Bs. 40.300|❌|
