@@ -3,8 +3,8 @@
 ## Dominios
 |Dominio|fecha|monto|estado|
 |-----|-----|-----|-----|
-|calisteniabolivia.com|03/09/2023| Bs 154.52|✅|
-|calisteniacompany.com|03/09/2023| Bs 154.52|❌|
+|calisteniabolivia.com|03/09/2023| Bs 154,52|✅|
+|calisteniacompany.com|03/09/2023| $us 35,16|❌|
 
 ## Mensualidades
 |fecha|monto|estado|
@@ -20,7 +20,7 @@
 |30/06/2022| Bs. 5.000|✅|
 |01/07/2022| Bs. 5.000|✅|
 |11/07/2022| Bs. 5.000|✅|
-|S/F| Bs. 10.000|✅|
+|Sin fecha| Bs. 10.000|✅|
 |DEUDA| Bs. 8.300|❌|
 
 ## Red Social
