@@ -1,5 +1,11 @@
 # Deudas a Servisofts
 
+## Dominios
+|Dominio|fecha|monto|estado|
+|-----|-----|-----|-----|
+|calisteniabolivia.com|03/09/2023| Bs 154.52|✅|
+|calisteniacompany.com|03/09/2023| Bs 154.52|❌|
+
 ## Mensualidades
 |fecha|monto|estado|
 |-----|-----|-----|
