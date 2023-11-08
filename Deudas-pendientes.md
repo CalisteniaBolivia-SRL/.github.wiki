@@ -7,10 +7,10 @@
 |calisteniacompany.com|03/09/2023| $us 35,16|❌|
 
 ## Mensualidades
-|fecha|monto|estado|
-|-----|-----|-----|
-|10/10/2023| $us 300|✅|
-|10/11/2023| $us 300|❌|
+|fecha|fecha pago |monto|estado|
+|-----|-----------|-----|------|
+|10/10/2023|80/11/2023| $us 300|✅|
+|10/11/2023|| $us 300|❌|
 
 
 ## Molinetes
