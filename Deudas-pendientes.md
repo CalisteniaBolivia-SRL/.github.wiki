@@ -18,7 +18,7 @@
 
 ## Molinetes
 
-Funcionando correctamente
+- Funcionando correctamente
 
 |fecha|monto|estado|
 |-----|-----|-----|
