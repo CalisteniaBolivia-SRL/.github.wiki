@@ -7,6 +7,9 @@
 |calisteniacompany.com|03/09/2023| $us 35,16|❌|
 
 ## Mensualidades
+
+- En mora
+
 |fecha pagar|fecha pago |monto|estado|
 |-----|-----------|-----|------|
 |10/10/2023|08/11/2023| $us 300|✅|
@@ -14,6 +17,9 @@
 
 
 ## Molinetes
+
+Funcionando correctamente
+
 |fecha|monto|estado|
 |-----|-----|-----|
 |16/05/2022| Bs. 4.000|✅|
@@ -24,6 +30,9 @@
 |DEUDA| Bs. 8.300|❌|
 
 ## Red Social
+
+- funcionando correctamente
+
 |fecha|monto|estado|
 |-----|-----|-----|
 |03/02/2023| Bs. 8.700|✅|
@@ -32,6 +41,9 @@
 |DEUDA| Bs. 12.671|❌|
 
 ## Contabilidad
+
+- listo pero sin habilitar por falta de pago. 
+
 |fecha|monto|estado|
 |-----|-----|-----|
 |03/02/2023| Bs. 8.700|✅|
