@@ -2,6 +2,8 @@
 
 ## Deuda actual.
 
+(Click aquí para ver la deuda actual)
+
 |Proyecto      | Deuda |  
 |--------------| --------- |  
 |Molinetes     | Bs.  8.300 |  
