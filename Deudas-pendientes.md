@@ -65,14 +65,14 @@
 
 Se plantea pagar la deuda pendiente en 12 cuotas con 0% de interes.
 
-El resultado mensual sería, 64.371 / 12 = Bs. 5364.25 
+El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 
 - A esto agregamos el servicio de servidores.
 
 |Descripcion   | Monto |  
 |--------------| --------- |  
-|Cuota      | Bs. 5.364,25  |  
-|Servidores  | Bs. 2.100,00 |  
-|**Total**    | **Bs. 7464.25** | 
+|Cuota      | Bs. 5.105,92  |  
+|Servidores  | Bs. 2.088,00 |  
+|**Total**    | **Bs. 7.193,92** | 
 
 - 
