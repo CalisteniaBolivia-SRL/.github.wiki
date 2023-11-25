@@ -48,3 +48,19 @@
 |-----|-----|-----|
 |03/02/2023| Bs. 8.700|✅|
 |DEUDA| Bs. 40.300|❌|
+
+
+# Propuesta reprogramación de pagos pendientes.
+
+## Deuda actual.
+
+|Proyecto      | Deuda |  
+|--------------| --------- |  
+|Molinetes     | Bs.  8.300 |  
+|Contabilidad  | Bs. 40.300 |  
+|Red Social    | Bs. 12.671 |  
+|Mensualidad   | Bs.  2.100 |  
+|**Total**    | **Bs. 64.371** | 
+
+
+
