@@ -2,7 +2,7 @@
 
 ## Deuda actual.
 
-(Click aquí para ver la deuda actual)
+[(Click aquí para ver la deuda actual)](Deudas-pendientes)
 
 |Proyecto      | Deuda |  
 |--------------| --------- |  
