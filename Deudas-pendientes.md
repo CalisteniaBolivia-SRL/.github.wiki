@@ -59,7 +59,7 @@
 |Molinetes     | Bs.  8.300 |  
 |Contabilidad  | Bs. 40.300 |  
 |Red Social    | Bs. 12.671 |  
-|**Total**    | **Bs. 64.371** | 
+|**Total**    | **Bs. 61.271** | 
 
 ## Propuesta.
 
@@ -74,3 +74,5 @@ El resultado mensual sería, 64.371 / 12 = Bs. 5364.25
 |Cuota      | Bs. 5.364,25  |  
 |Servidores  | Bs. 2.100,00 |  
 |**Total**    | **Bs. 7464.25** | 
+
+- 
