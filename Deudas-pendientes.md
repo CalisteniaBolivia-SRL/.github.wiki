@@ -59,8 +59,18 @@
 |Molinetes     | Bs.  8.300 |  
 |Contabilidad  | Bs. 40.300 |  
 |Red Social    | Bs. 12.671 |  
-|Mensualidad   | Bs.  2.100 |  
 |**Total**    | **Bs. 64.371** | 
 
+## Propuesta.
 
+Se plantea pagar la deuda pendiente en 12 cuotas con 0% de interes.
 
+El resultado mensual sería, 64.371 / 12 = Bs. 5364.25 
+
+- A esto agregamos el servicio de servidores.
+
+|Descripcion   | Monto |  
+|--------------| --------- |  
+|Cuota      | Bs. 5.364,25  |  
+|Servidores  | Bs. 2.100,00 |  
+|**Total**    | **Bs. 7464.25** | 
