@@ -17,14 +17,6 @@ Se plantea pagar la deuda pendiente en 12 cuotas con 0% de interes.
 
 El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 
-- A esto agregamos el servicio de servidores.
-
-|Descripcion   | Monto |  
-|--------------| --------- |  
-|Cuota      | Bs. 5.105,92  |  
-|Servidores  | Bs. 2.088,00 |  
-|**Total**    | **Bs. 7.193,92** | 
-
 # Modulo de Administracion e inventario
 
 - El objetivo de este plan de pagos es a largo plazo, para finalizar el 2024 con un sistema integrado entre ventas, asistencia, administracion y contabilidadad, agregar un costo razonable para llegar a un acuerdo favorable mensual para ambas empresas. Agregamos este modulo al plan de pagos mensual.
@@ -35,7 +27,7 @@ El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 |Costo mensual      | Bs. 39.680,00 / 12 =  3.306,00 |  
 
 
-- Total a pagar mensual = 7.193,92 + 3.306,00 = Bs. 10.500,58
+- Total a pagar mensual = 5.105,92 + 3.306,00 = Bs. 8.411.92
 
 ## Plan de pagos
 
