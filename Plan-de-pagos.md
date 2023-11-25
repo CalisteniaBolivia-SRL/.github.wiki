@@ -29,7 +29,7 @@ El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 
 |Descripcion        | Monto |  
 |-------------------| --------- |  
-|Costo del módulo      | Bs. 39.000,00  |  
+|Costo del módulo      | Bs. 39.680,00  |  
 |Costo mensual      | Bs. 39.680,00 / 12 =  3.306,00 |  
 
 
