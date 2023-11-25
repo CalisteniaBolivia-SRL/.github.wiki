@@ -46,4 +46,5 @@ El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 |⚠️|10/11/2023  |  | Bs. 8.411.92 |   |  
 |⚠️|10/12/2023  |  | Bs. 8.411.92 |   |  
 
+
 (Este monto no incluye servidores)
