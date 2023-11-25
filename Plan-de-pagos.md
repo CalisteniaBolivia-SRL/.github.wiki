@@ -25,7 +25,7 @@ El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 
 # Modulo de Administracion e inventario
 
-- El objetivo de este plan de pagos es a largo plazo, para finalizar el 2024 con un sistema integrado entre ventas, asistencia, administracion y contabilidadad, agregar un costo razonable para llegar a un acuerdo faborable mensual para ambas empresas. Agregamos este modulo al plan de pagos mensual.
+- El objetivo de este plan de pagos es a largo plazo, para finalizar el 2024 con un sistema integrado entre ventas, asistencia, administracion y contabilidadad, agregar un costo razonable para llegar a un acuerdo favorable mensual para ambas empresas. Agregamos este modulo al plan de pagos mensual.
 
 |Descripcion        | Monto |  
 |-------------------| --------- |  
