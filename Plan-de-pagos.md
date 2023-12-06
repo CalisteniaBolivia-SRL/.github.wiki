@@ -13,15 +13,15 @@
 
 ## Propuesta.
 
-Se plantea pagar la deuda pendiente en 12 cuotas con 0% de interes.
+Se plantea pagar la deuda pendiente en 12 cuotas con 0% de interés.
 
 El resultado mensual sería, 61.271 / 12 = Bs. 5.105,92
 
-# Modulo de Administracion e inventario
+# Modulo de Administración e inventario
 
-- El objetivo de este plan de pagos es a largo plazo, para finalizar el 2024 con un sistema integrado entre ventas, asistencia, administracion y contabilidadad, agregar un costo razonable para llegar a un acuerdo favorable mensual para ambas empresas. Agregamos este modulo al plan de pagos mensual.
+- El objetivo de este plan de pagos es a largo plazo, para finalizar el 2024 con un sistema integrado entre ventas, asistencia, administración y contabilidadad, agregar un costo razonable para llegar a un acuerdo favorable mensual para ambas empresas. Agregamos este módulo al plan de pagos mensual.
 
-|Descripcion        | Monto |  
+|Descripción        | Monto |  
 |-------------------| --------- |  
 |Costo del módulo      | Bs. 39.680,00  |  
 |Costo mensual      | Bs. 39.680,00 / 12 =  3.306,00 |  
