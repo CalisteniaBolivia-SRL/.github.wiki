@@ -1,6 +1,8 @@
 Resumen de la reunión en calistenia la fecha 28 de enero de 2023.
 
-Esta fue la reunion de apertura del anho 2024 Servisofts - Calistenia.
+Esta fue la reunión de apertura del año 2024 Servisofts - Calistenia.
+Se hablo de los proyectos en calistenia y los clasificamos en 2 grupos ( Red Social, Molinetes, Facturación ) y 
+
 
 ## App Red Social
 
@@ -35,6 +37,4 @@ El modulo de facturacin automatica se esta desarrollando en conjunto con la empr
 4. Integracion del sistema de Calistenia por parte de Servisofts SRL ( 3500 Bs. )
 
 
-## Cuentas, pagos y deudas.
 
-Se acordo el pago 
