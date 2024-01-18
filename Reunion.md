@@ -22,3 +22,15 @@ Se abordó que la red social de calistenia nesecita 6 puntos que requieren atenc
 
 1. Se dijo que el sistema de molinetes estaba funcionando correctamente, se seguirá probando pero en general ya funciona.
 2. Se hizo notar el precio de la implementacion de cada nuevo molinete y se solicito un descuento ( AUN SIN REVISAR )
+
+## Sistema de Facturacion
+
+El modulo de facturacin automatica se esta desarrollando en conjunto con la empresa Strasol SRL. El proceso de integracion consta de 4 partes principales.
+
+1. Compra de el certificado a Impuestos Nacionales. ( 179 Bs. )
+2. Registro y configuración por parte de Strasol SRL. ( 50$ )
+3. Acuerdo de precio por uso del servicio a Strasol SRL. ( ? )
+4. Integracion del sistema de Calistenia por parte de Servisofts SRL ( 3500 Bs. )
+
+
+
