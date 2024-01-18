@@ -1,5 +1,7 @@
 Resumen de la reunión en calistenia la fecha 28 de enero de 2023.
 
+Esta fue la reunion de apertura del anho 2024 Servisofts - Calistenia.
+
 ## App Red Social
 
 Se abordó que la red social de calistenia nesecita 6 puntos que requieren atención inmediata, para llevar a cabo estos puntos se requiere la disponibilidad de el Ing. Alvaro Siles en conjunto con el equipo Servisofts.
@@ -33,4 +35,6 @@ El modulo de facturacin automatica se esta desarrollando en conjunto con la empr
 4. Integracion del sistema de Calistenia por parte de Servisofts SRL ( 3500 Bs. )
 
 
+## Cuentas, pagos y deudas.
 
+Se acordo el pago 
