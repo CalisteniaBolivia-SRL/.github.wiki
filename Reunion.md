@@ -50,4 +50,5 @@ Se hablo del tema de las becas, llegando al acuerdo que se asignaran 3 becas par
 Las becas fueron parte del trato inicial por el desarrollo del sistema de calistenia.
 
 
-
+## Servidores 
+Se  esta preparando la cotización del incremento de la cuota mensual de servidores.
