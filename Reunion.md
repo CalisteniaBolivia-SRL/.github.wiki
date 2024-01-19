@@ -51,6 +51,8 @@ Las becas fueron parte del trato inicial por el desarrollo del sistema de calist
 
 
 ## Servidores 
+Se hablo del crecimiento que ah tenido calistenia en consumo de recursos del servidor y se explico los motivos del necesario incremento de las cuotas de servidores tomando en cuenta que la Red Social va a mostrar videos.
+ 
 Se  esta preparando la cotización del incremento de la cuota mensual de servidores.
 
 
