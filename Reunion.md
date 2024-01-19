@@ -1,7 +1,10 @@
 Resumen de la reunión en calistenia la fecha 28 de enero de 2023.
 
 Esta fue la reunión de apertura del año 2024 Servisofts - Calistenia.
-Se hablo de los proyectos en calistenia y los clasificamos en 2 grupos ( Red Social, Molinetes, Facturación ) y 
+Se hablo de los proyectos en calistenia y los clasificamos en 2 grupos ( Red Social, Molinetes, Facturación ) como primer etapa y ( Contabilidad, almacenes ) segunda etapa.
+Se llego al acuerdo que vamos a finalizar la primera etapa tanto los pendientes de parte de los desarrolladores y los pagos de parte de calistenia en un lapso de 4 meses y 4 pagos.
+
+
 
 
 ## App Red Social
@@ -35,6 +38,16 @@ El modulo de facturacin automatica se esta desarrollando en conjunto con la empr
 2. Registro y configuración por parte de Strasol SRL. ( 50$ )
 3. Acuerdo de precio por uso del servicio a Strasol SRL. ( ? )
 4. Integracion del sistema de Calistenia por parte de Servisofts SRL ( 3500 Bs. )
+
+
+
+## Tema becas
+Se hablo del tema de las becas, llegando al acuerdo que se asignaran 3 becas para las siguientes personas:
+- Liceth Diana Flores.
+- Roy Ruddy Paz D.
+- Ricardo Paz D.
+
+Las becas fueron parte del trato inicial por el desarrollo del sistema de calistenia.
 
 
 
