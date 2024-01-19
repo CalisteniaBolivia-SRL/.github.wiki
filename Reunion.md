@@ -3,7 +3,7 @@ Resumen de la reunión en calistenia la fecha 28 de enero de 2023.
 Esta fue la reunión de apertura del año 2024 Servisofts - Calistenia.
 Se hablo de los proyectos en calistenia y los clasificamos en 2 grupos ( Red Social, Molinetes, Facturación ) como primer etapa y ( Contabilidad, almacenes ) segunda etapa.
 Se llego al acuerdo que vamos a finalizar la primera etapa tanto los pendientes de parte de los desarrolladores y los pagos de parte de calistenia en un lapso de 4 meses y 4 pagos.
-
+La segunda etapa queda detenida hasta finalizar la primera etapa.
 
 
 
@@ -52,3 +52,5 @@ Las becas fueron parte del trato inicial por el desarrollo del sistema de calist
 
 ## Servidores 
 Se  esta preparando la cotización del incremento de la cuota mensual de servidores.
+
+
