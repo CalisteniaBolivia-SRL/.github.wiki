@@ -56,3 +56,7 @@ Se hablo del crecimiento que ah tenido calistenia en consumo de recursos del ser
 Se  esta preparando la cotización del incremento de la cuota mensual de servidores.
 
 
+## Facturas
+
+Se tiene que ver por parte de las dos empresas el tema de las facturas pendientes.
+
