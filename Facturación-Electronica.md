@@ -22,8 +22,8 @@ Dentro del paquete se creara un campo donde se escogerá el código de producto 
 
 ## Requerimientos
 
-1. Usuario y contraseña de impuestos nacionales. ( Alvaro lo esta revisando )
-2. Nuevo certificado ( Ruddy lo esta revisando )
+1. Usuario y contraseña de impuestos nacionales. ( Alvaro lo entrego en la fecha 01/02/2024) por whatsapp.
+2. Nuevo certificado ( Ruddy lo esta revisando ).
 3. Definir que compras serán facturadas automáticamente. 
 4. Definir la glosa de la factura.
 
