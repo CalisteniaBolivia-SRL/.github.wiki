@@ -1,7 +1,7 @@
 Se discutió que la red social de Calistenia necesita 6 puntos que requieren atención inmediata, para llevar a cabo estos puntos se requiere la disponibilidad de el **Ing. Alvaro Siles** en conjunto con el equipo Servisofts. 🚀
 
 1. **Peso, índice de masa, etc. ( Datos requeridos para un control nutricional ).** Esto se realizará por parte del panel administrativo y también de la app. Se requiere un historial de los cambios. 📊
-   - 💡Consultar a la nutricionista, ¿qué datos vamos a registrar a cada usuario? 🥦📋
+   - 💡❓❔Consultar a la nutricionista, ¿qué datos vamos a registrar a cada usuario? 🥦📋
 
 2. **Mostrar número de racha de meses consecutivos y definir un valor de días de tolerancia.**
    - 💡**Equipo Servisofts** tiene que desarrollar en la **APP**. 📅📈
