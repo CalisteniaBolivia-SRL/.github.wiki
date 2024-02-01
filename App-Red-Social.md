@@ -3,11 +3,11 @@ Se abordó que la red social de Calistenia nesecita 6 puntos que requieren atenc
 
 1. Peso, índice de masa, etc. ( Datos requeridos para un control nutricional ). Esto se realizará por parte del panel administrativo y también de la app. Se requiere un historial de los cambios.
 
-consultar a la nutricionista
+* consultar a la nutricionista, que datos vamos a registrar a cada usuario
 
 
 2. Mostrar número de racha de meses consecutivos y definir un valor de días de tolerancia.
-ricardo lo tiene que ver, 
+**Equipo servisofts ** tiene que desarrollar en la **APP**
 
 3. Retos conectados a un paquete por parte administrativa y en la app que salga la información del reto.
 alvaro tiene que desarrollar en el palnel administrativo
