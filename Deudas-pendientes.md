@@ -4,7 +4,6 @@
 |Dominio|fecha|monto|estado|
 |-----|-----|-----|-----|
 |calisteniabolivia.com|03/09/2023| Bs 154,52|✅|
-|calisteniacompany.com|03/09/2023| $us 35,16|❌|
 
 ## Mensualidades
 
@@ -29,7 +28,7 @@
 |01/07/2022| Bs. 5.000|✅|
 |11/07/2022| Bs. 5.000|✅|
 |Sin fecha| Bs. 10.000|✅|
-|DEUDA| Bs. 8.300|❌|
+|DEUDA| Bs. 8.300|⚠️|
 
 ## Red Social
 
@@ -40,7 +39,7 @@
 |03/02/2023| Bs. 8.700,00|✅|
 |20/05/2023| Bs. 7.000,00|✅|
 |12/07/2023| Bs. 15.000,00|✅|
-|DEUDA| Bs. 12.671,00|❌|
+|DEUDA| Bs. 12.671,00|⚠️|
 
 
 ## Contabilidad
@@ -58,8 +57,13 @@
 || Molinetes |Bs. 8.300,00|❌|
 || Red Social |Bs. 12.671,00|❌|
 || Facturación |Bs. 3.500,00|❌|
-|| Contabilidad |Bs. 40.300,00|❌|
+
 |31/01/2024| Primer pago |Bs. 6.117,75|✅|
+
+## Deuda TOtal
+|Descripcion|monto|
+|-----|-----|
+| DEUDA |Bs. 40.300,00|
 
 
 
