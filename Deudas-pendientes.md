@@ -51,7 +51,7 @@
 |03/02/2023| Bs. 8.700,00|✅|
 |DEUDA| Bs. 40.300,00|❌|
 
-## Deuda TOtal
+## Deuda Total
 |fecha|Descripcion|monto|estado|
 |-----|-----|-----|-----|
 || Molinetes |Bs. 8.300,00|❌|
