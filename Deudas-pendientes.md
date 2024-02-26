@@ -42,6 +42,7 @@
 |12/07/2023| Bs. 15.000|✅|
 |DEUDA| Bs. 12.671|❌|
 
+
 ## Contabilidad
 
 - listo pero sin habilitar por falta de pago. 
@@ -50,4 +51,12 @@
 |-----|-----|-----|
 |03/02/2023| Bs. 8.700|✅|
 |DEUDA| Bs. 40.300|❌|
+
+## Deuda TOtal
+|fecha|Descripcion|monto|estado|
+|-----|-----|-----|-----|
+|| Molinetes |Bs. 8.300|❌|
+|| Red Social |Bs. 12.671|❌|
+|| Contabilidad |Bs. 40.300|❌|
+
 
