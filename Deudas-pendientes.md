@@ -57,14 +57,5 @@
 || Molinetes |Bs. 8.300,00|❌|
 || Red Social |Bs. 12.671,00|❌|
 || Facturación |Bs. 3.500,00|❌|
+|| Contabilidad |Bs. 40.300,00|❌|
 |31/01/2024| Primer pago |Bs. 6.117,75|✅|
-
-## Deuda TOtal
-
-|Descripcion|monto|
-|-----|-----|
-| DEUDA |Bs. 18.353,25|
-| DEUDA CONTABILIDAD |Bs.  40.300,00|
-
-
-
