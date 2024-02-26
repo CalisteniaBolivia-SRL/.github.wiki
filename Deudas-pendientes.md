@@ -37,10 +37,10 @@
 
 |fecha|monto|estado|
 |-----|-----|-----|
-|03/02/2023| Bs. 8.700|✅|
-|20/05/2023| Bs. 7.000|✅|
-|12/07/2023| Bs. 15.000|✅|
-|DEUDA| Bs. 12.671|❌|
+|03/02/2023| Bs. 8.700,00|✅|
+|20/05/2023| Bs. 7.000,00|✅|
+|12/07/2023| Bs. 15.000,00|✅|
+|DEUDA| Bs. 12.671,00|❌|
 
 
 ## Contabilidad
@@ -49,14 +49,17 @@
 
 |fecha|monto|estado|
 |-----|-----|-----|
-|03/02/2023| Bs. 8.700|✅|
-|DEUDA| Bs. 40.300|❌|
+|03/02/2023| Bs. 8.700,00|✅|
+|DEUDA| Bs. 40.300,00|❌|
 
 ## Deuda TOtal
 |fecha|Descripcion|monto|estado|
 |-----|-----|-----|-----|
-|| Molinetes |Bs. 8.300|❌|
-|| Red Social |Bs. 12.671|❌|
-|| Contabilidad |Bs. 40.300|❌|
+|| Molinetes |Bs. 8.300,00|❌|
+|| Red Social |Bs. 12.671,00|❌|
+|| Facturación |Bs. 3.500,00|❌|
+|| Contabilidad |Bs. 40.300,00|❌|
+|31/01/2024| Primer pago |Bs. 6.117,75|✅|
+
 
 
