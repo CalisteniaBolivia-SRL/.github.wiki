@@ -5,6 +5,19 @@
 |-----|-----|-----|-----|
 |calisteniabolivia.com|03/09/2023| Bs 154,52|✅|
 
+
+
+## Plan de pagos Molinetes, Red Social, Facturacion. (NO INCLUYE CONTABILIDAD )
+
+- En mora
+
+fecha pagar|fecha pago |monto|estado|
+-----|-----------|-----|------|
+07/01/2023|31/01/2024| 6117,75 Bs.|✅|
+07/02/2023| x|  6117,75 Bs. |✅|
+07/03/2023| X| 6117,75 Bs.|❌| |
+07/04/2023| x| 6117,75 Bs.|❌| |
+
 ## Mensualidades
 
 - En mora
@@ -15,9 +28,14 @@
 |Oct-23|10/11/2023|14/12/2023| $us 300|✅|
 |Nov-23|10/12/2023|10/01/2024| $us 300|✅|
 |Dic-23|10/01/2023|31/01/2024| $us 300|✅|
-|Ene-24|10/02/2023| $us 300| $us 300|✅
-|Feb-24|10/03/2023| $us 300|❌|
-|Mar-24|10/04/2023| $us 300|❌|
+|Ene-24|10/02/2023| $us 300| $us 300|✅|
+|Feb-24|10/03/2023| $us 300|❌| |
+|Mar-24|10/04/2023| $us 300|❌| |
+
+
+
+
+
 
 ## Molinetes
 
@@ -31,7 +49,7 @@
 |11/07/2022| Bs. 5.000|✅|
 |Sin fecha| Bs. 10.000|✅|
 |DEUDA| Bs. 8.300|❌|
-
+- La deuda se fue al plan de pagos.
 ## Red Social
 
 - funcionando correctamente
@@ -42,7 +60,7 @@
 |20/05/2023| Bs. 7.000,00|✅|
 |12/07/2023| Bs. 15.000,00|✅|
 |DEUDA| Bs. 12.671,00|❌|
-
+- La deuda se fue al plan de pagos.
 
 ## Contabilidad
 
