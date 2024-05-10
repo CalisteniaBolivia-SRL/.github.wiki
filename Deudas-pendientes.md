@@ -49,7 +49,7 @@ fecha pagar|fecha pago |monto|estado|
 |01/07/2022| Bs. 5.000|✅|
 |11/07/2022| Bs. 5.000|✅|
 |Sin fecha| Bs. 10.000|✅|
-|DEUDA| Bs. 8.300|❌|
+|RECALCULADO| Bs. 8.300|♻️|
 - La deuda se fue al plan de pagos.
 ## Red Social
 
@@ -60,7 +60,8 @@ fecha pagar|fecha pago |monto|estado|
 |03/02/2023| Bs. 8.700,00|✅|
 |20/05/2023| Bs. 7.000,00|✅|
 |12/07/2023| Bs. 15.000,00|✅|
-|DEUDA| Bs. 12.671,00|❌|
+|RECALCULADO| Bs. 12.671,00| ♻️|
+
 - La deuda se fue al plan de pagos.
 
 ## Contabilidad
