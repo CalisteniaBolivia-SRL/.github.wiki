@@ -1,20 +1,21 @@
+# Hoja de Ruta del Sistema - Calistenia Bolivia
 
 ## 1. Introducción
 **Objetivo:** Proveer una visión clara del desarrollo del sistema y los planes futuros.
 
 ## 2. Resumen del Proyecto
-En Abril de 2021 se llamó a la empresa `Servisofts Srl.` para realizar una auditoria a su anterior sistema ya que su anterior equipo de sistemas dejo de mantener el proyecto.
+En abril de 2021, se contrató a la empresa `Servisofts Srl.` para realizar una auditoría del sistema anterior, ya que el equipo de sistemas previo dejó de mantener el proyecto.
 
-A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
+A raíz de esta auditoría, nace el proyecto `Calistenia Bolivia App`.
 
 ## 3. Hitos Importantes
 
 ### 2021
-- **Mayo 01:** Inicio de auditoria.
+- **Mayo 01:** Inicio de auditoría.
 - **Julio 01:** Módulo de gestión de usuarios.
 - **Agosto 01:** Módulo de roles y permisos.
 - **Septiembre 01:** Módulo de Bancos.
-- **Ocubre 01:** Módulo de Sucursales.
+- **Octubre 01:** Módulo de Sucursales.
 - **Noviembre 01:** Módulo de cajas.
 - **Diciembre 01:** Módulo de asistencias manuales.
 
@@ -29,42 +30,39 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 - **Febrero 03:** Contabilidad.
 
 ### 2024
-- **Febrero 01:** Intgración Facturación con siat.
-
+- **Febrero 01:** Integración de Facturación con SIAT.
 
 ## 4. Tecnologías Utilizadas
 - **Infraestructura:** Linux, Docker.
 - **Lenguajes:** Java, JavaScript.
-- **Frameworks:** React Native, Sping.
+- **Frameworks:** React Native, Spring.
 - **Base de Datos:** PostgreSQL.
 
-## 5. Matenimiento
-Para lograr mantener vivo el sistema Calistenia Bolivia, se necesita la participacion de varios desarrolladores, que cumplen las siguientes funciones.
+## 5. Mantenimiento
+Para mantener el sistema Calistenia Bolivia, se requiere la participación de varios desarrolladores que cumplen las siguientes funciones:
 
 ### **Servisofts:** 
-- Prestar servisio de servidores.
-- Mantener un monitoreo de los servicios y su buen funcionamiento.
-- Realizar backups y los respaldos correspondientes.
-- Permiso y seguimiento a cualquier modificacion de las bases de datos.
-- Permiso y seguimiento a cualquier modificacion del codigo backend.
+- Proveer servicio de servidores.
+- Monitorear los servicios y su buen funcionamiento.
+- Realizar backups y respaldos correspondientes.
+- Autorizar y supervisar cualquier modificación en las bases de datos.
+- Autorizar y supervisar cualquier modificación del código backend.
 
 ### **IT Calistenia:** 
-- Busqueda y reporte de bugs.
-- Monitoreo de que el sistema este 100% funcionando.
-- Monitoreo de que el sistema este 100% funcionando.
+- Buscar y reportar bugs.
+- Monitorear que el sistema esté funcionando al 100%.
+- Asegurar la disponibilidad y funcionamiento continuo del sistema.
 
 ## 6. Desafíos y Soluciones
 - **Desafío:** Integración con sistemas heredados.
-- **Solución:** Desarrollo de API intermedias.
+- **Solución:** Desarrollo de APIs intermedias.
 
 ## 7. Plan Futuro 2024
-- **Julio:** Implementación de módulo contable con sus diferentes disparos.
-
-
+- **Julio:** Implementación de módulo contable con sus diferentes funcionalidades.
 
 ## 8. Recursos
 - **Repositorios de Código:** [GitHub](#).
-- **Documentación:** Area de IT Calistenia bolivia.
+- **Documentación:** Área de IT Calistenia Bolivia.
 
-## 10. Conclusión
-Este documento provee una visión completa del desarrollo del sistema.
+## 9. Conclusión
+Este documento provee una visión completa del desarrollo del sistema. Para más información, contactar a desarrollo@calisteniabolivia.com.
