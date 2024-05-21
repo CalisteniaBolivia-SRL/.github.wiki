@@ -1,6 +1,4 @@
 
-![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/78bc1ef1-2dc4-4e81-82ae-f665f60e3bc3)
-
 ## 1. Introducción
 **Objetivo:** Proveer una visión clara del desarrollo del sistema y los planes futuros.
 
