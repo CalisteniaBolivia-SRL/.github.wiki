@@ -38,6 +38,21 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 - **Frameworks:** React Native, Sping.
 - **Base de Datos:** PostgreSQL.
 
+## 5. Matenimiento
+Para lograr mantener vivo el sistema Calistenia Bolivia, se necesita la participacion de varios desarrolladores, que cumplen las siguientes funciones.
+
+### **Servisofts:** 
+- Prestar servisio de servidores.
+- Mantener un monitoreo de los servicios y su buen funcionamiento.
+- Realizar backups y los respaldos correspondientes.
+- Permiso y seguimiento a cualquier modificacion de las bases de datos.
+- Permiso y seguimiento a cualquier modificacion del codigo backend.
+
+### **IT Calistenia:** 
+- Busqueda y reporte de bugs.
+- Monitoreo de que el sistema este 100% funcionando.
+- Monitoreo de que el sistema este 100% funcionando.
+
 ## 6. Desafíos y Soluciones
 - **Desafío:** Integración con sistemas heredados.
 - **Solución:** Desarrollo de API intermedias.
