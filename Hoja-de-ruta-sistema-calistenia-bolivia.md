@@ -66,12 +66,5 @@ Para lograr mantener vivo el sistema Calistenia Bolivia, se necesita la particip
 - **Repositorios de Código:** [GitHub](#).
 - **Documentación:** Area de IT Calistenia bolivia.
 
-## 9. Equipo de Desarrollo
-- **Dev:** Ricardo Paz Demiquel.
-- **Dev:** Roy Ruddy Paz Demiquel.
-- **Dev:** Alvaro Sílez.
-- **Colab:** Jose Miguel Parada Velarde.
-- **Colab:** Vany Campos Flores.
-
 ## 10. Conclusión
 Este documento provee una visión completa del desarrollo del sistema.
