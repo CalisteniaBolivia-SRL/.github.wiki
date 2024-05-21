@@ -59,6 +59,9 @@ Para mantener el sistema Calistenia Bolivia, se requiere la participación de va
 - Resolver bugs de front-end y en caso de urgencia otro tipo de bug Bajo supervision de un funcionario de Servisofts.
 - Reportar cada bug en el apartado de [issues](https://github.com/CalisteniaBolivia-SRL/.github/issues) de calistenia bolivia. (Servisofts solo resolverá bugs que se encuentren reportados)
 
+- `Servisofts Srl` asigna una persona de IT para la correcta gestion de las operaciones en `Calistenia Bolivia`, esta persona se encarga de todo lo mensionado anteriormente y de otras tareas asignadas por calistenia.
+- Para un mejor control
+
 ## 6. Desafíos y Soluciones
 - **Desafío:** Integración con sistemas heredados.
 - **Solución:** Desarrollo de APIs intermedias.
