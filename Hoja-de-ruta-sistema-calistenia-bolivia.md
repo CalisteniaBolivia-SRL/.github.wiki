@@ -54,7 +54,9 @@ Para mantener el sistema Calistenia Bolivia, se requiere la participación de va
 ### **IT Calistenia:** 
 - Buscar y reportar bugs.
 - Monitorear que el sistema esté funcionando al 100%.
-- Asegurar la disponibilidad y funcionamiento continuo del sistema.
+- Asegurar la disponibilidad y funcionamiento contínuo del sistema.
+- Modificar el front-end a gusto de los funcionarios de calistenia.
+- Resolver bugs de front-end y en caso de urgencia otro tipo de bug Bajo supervision de un funcionario de Servisofts.
 
 ## 6. Desafíos y Soluciones
 - **Desafío:** Integración con sistemas heredados.
