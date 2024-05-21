@@ -33,6 +33,7 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 
 
 ## 4. Tecnologías Utilizadas
+- **Infraestructura:** Linux, Docker.
 - **Lenguajes:** Java, JavaScript.
 - **Frameworks:** React Native, Sping.
 - **Base de Datos:** PostgreSQL.
@@ -43,7 +44,7 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 
 ## 7. Plan Futuro 2024
 - **Julio:** Implementación de módulo contable con sus diferentes disparos.
-- **Agosto:** Optimización de rendimiento y escalabilidad.
+
 
 
 ## 8. Recursos
@@ -51,8 +52,11 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 - **Documentación:** Area de IT Calistenia bolivia.
 
 ## 9. Equipo de Desarrollo
-- **Principal Desarrollador:** Juan Pérez.
-- **Colaboradores:** Ana López, Carlos Martínez.
+- **Dev:** Ricardo Paz Demiquel.
+- **Dev:** Roy Ruddy Paz Demiquel.
+- **Dev:** Alvaro Sílez.
+- **Colab:** Jose Miguel Parada Velarde.
+- **Colab:** Vany Campos Flores.
 
 ## 10. Conclusión
-Este documento provee una visión completa del desarrollo del sistema. Para más información, contactar a desarrollo@calisteniabolivia.com.
+Este documento provee una visión completa del desarrollo del sistema.
