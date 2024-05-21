@@ -3,7 +3,9 @@
 **Objetivo:** Proveer una visión clara del desarrollo del sistema y los planes futuros.
 
 ## 2. Resumen del Proyecto
-El sistema comenzó en 2019 con un módulo inicial de gestión de usuarios y ha evolucionado para incluir varios módulos y aplicaciones móviles.
+En Abril de 2021 se llamó a la empresa `Servisofts Srl.` para realizar una auditoria a su anterior sistema ya que su anterior equipo de sistemas dejo de mantener el proyecto.
+
+A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 
 ## 3. Hitos Importantes
 - **2019-01-01:** Inicio del proyecto.
