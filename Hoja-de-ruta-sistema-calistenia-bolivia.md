@@ -1,0 +1,42 @@
+
+## 1. Introducción
+**Objetivo:** Proveer una visión clara del desarrollo del sistema y los planes futuros.
+
+## 2. Resumen del Proyecto
+El sistema comenzó en 2019 con un módulo inicial de gestión de usuarios y ha evolucionado para incluir varios módulos y aplicaciones móviles.
+
+## 3. Hitos Importantes
+- **2019-01-01:** Inicio del proyecto.
+- **2019-06-01:** Primer lanzamiento del módulo de gestión de usuarios.
+- **2020-03-01:** Añadido módulo de inventarios.
+- **2021-05-01:** Desarrollo de la primera aplicación móvil.
+
+## 4. Módulos y Funcionalidades
+- **Gestión de Usuarios:** Registro, inicio de sesión, roles.
+- **Inventarios:** Control de stock, reportes.
+- **Facturación:** Generación de facturas, reportes financieros.
+- **Aplicación Móvil:** Funcionalidades básicas de usuario.
+
+## 5. Tecnologías Utilizadas
+- **Lenguajes:** Python, JavaScript.
+- **Frameworks:** Django, React Native.
+- **Base de Datos:** PostgreSQL.
+
+## 6. Desafíos y Soluciones
+- **Desafío:** Integración con sistemas heredados.
+- **Solución:** Desarrollo de API intermedias.
+
+## 7. Plan Futuro
+- **Q3 2024:** Implementación de módulo de analítica.
+- **Q1 2025:** Optimización de rendimiento y escalabilidad.
+
+## 8. Recursos y Documentación
+- **Manuales de Usuario:** [Enlace a manuales](#).
+- **Repositorios de Código:** [GitHub](#).
+
+## 9. Equipo de Desarrollo
+- **Principal Desarrollador:** Juan Pérez.
+- **Colaboradores:** Ana López, Carlos Martínez.
+
+## 10. Conclusión
+Este documento provee una visión completa del desarrollo del sistema. Para más información, contactar a desarrollo@calisteniabolivia.com.
