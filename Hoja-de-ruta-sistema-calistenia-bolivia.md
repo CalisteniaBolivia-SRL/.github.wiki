@@ -68,4 +68,4 @@ Para mantener el sistema Calistenia Bolivia, se requiere la participación de va
 - **Documentación:** Área de IT Calistenia Bolivia.
 
 ## 9. Conclusión
-Este documento provee una visión completa del desarrollo del sistema. Para más información, contactar a desarrollo@calisteniabolivia.com.
+Este documento provee una visión completa del desarrollo del sistema.
