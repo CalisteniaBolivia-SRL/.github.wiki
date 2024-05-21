@@ -33,7 +33,7 @@ A raíz de esta auditoría, nace el proyecto [Calistenia Bolivia App](https://ww
 - **Febrero 01:** Integración de Facturación con SIAT.
 
 ## 4. Tecnologías Utilizadas
-- **Infraestructura:** [Linux](https://en.wikipedia.org/wiki/Linux), [Docker](https://www.docker.com/).
+- **Infraestructura:** [Linux](https://en.wikipedia.org/wiki/Linux), [Docker](https://www.docker.com/), [Micro servicios](https://microservices.io/).
 - **Lenguajes:** [Java](https://www.java.com/es/), [JavaScript](https://js.org/).
 - **Frameworks:** [React Native](https://reactnative.dev/), [Spring](https://spring.io/).
 - **Base de Datos:** [PostgreSQL](https://www.postgresql.org/).
