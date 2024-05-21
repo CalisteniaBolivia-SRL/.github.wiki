@@ -6,7 +6,7 @@
 ## 2. Resumen del Proyecto
 En abril de 2021, se contrató a la empresa `Servisofts Srl.` para realizar una auditoría del sistema anterior, ya que el equipo de sistemas previo dejó de mantener el proyecto.
 
-A raíz de esta auditoría, nace el proyecto [https://www.calisteniabolivia.com/](Calistenia Bolivia App).
+A raíz de esta auditoría, nace el proyecto [Calistenia Bolivia App](https://www.calisteniabolivia.com/)
 
 ## 3. Hitos Importantes
 
