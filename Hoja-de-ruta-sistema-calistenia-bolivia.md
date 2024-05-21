@@ -66,7 +66,7 @@ Para mantener el sistema Calistenia Bolivia, se requiere la participación de va
 - **Julio:** Implementación de módulo contable con sus diferentes funcionalidades.
 
 ## 8. Recursos
-- **Repositorios de Código:** [GitHub](#).
+- **Repositorios de Código:** [GitHub](https://github.com/orgs/CalisteniaBolivia-SRL/repositories).
 - **Documentación:** Área de IT Calistenia Bolivia.
 
 ## 9. Conclusión
