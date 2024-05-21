@@ -32,28 +32,23 @@ A raíz de esta auditoría nace el proyecto `Calistenia Bolivia App`.
 - **Febrero 01:** Intgración Facturación con siat.
 
 
-## 4. Módulos y Funcionalidades
-- **Gestión de Usuarios:** Registro, inicio de sesión, roles.
-- **Inventarios:** Control de stock, reportes.
-- **Facturación:** Generación de facturas, reportes financieros.
-- **Aplicación Móvil:** Funcionalidades básicas de usuario.
-
-## 5. Tecnologías Utilizadas
-- **Lenguajes:** Python, JavaScript.
-- **Frameworks:** Django, React Native.
+## 4. Tecnologías Utilizadas
+- **Lenguajes:** Java, JavaScript.
+- **Frameworks:** React Native, Sping.
 - **Base de Datos:** PostgreSQL.
 
 ## 6. Desafíos y Soluciones
 - **Desafío:** Integración con sistemas heredados.
 - **Solución:** Desarrollo de API intermedias.
 
-## 7. Plan Futuro
-- **Q3 2024:** Implementación de módulo de analítica.
-- **Q1 2025:** Optimización de rendimiento y escalabilidad.
+## 7. Plan Futuro 2024
+- **Julio:** Implementación de módulo contable con sus diferentes disparos.
+- **Agosto:** Optimización de rendimiento y escalabilidad.
 
-## 8. Recursos y Documentación
-- **Manuales de Usuario:** [Enlace a manuales](#).
+
+## 8. Recursos
 - **Repositorios de Código:** [GitHub](#).
+- **Documentación:** Area de IT Calistenia bolivia.
 
 ## 9. Equipo de Desarrollo
 - **Principal Desarrollador:** Juan Pérez.
