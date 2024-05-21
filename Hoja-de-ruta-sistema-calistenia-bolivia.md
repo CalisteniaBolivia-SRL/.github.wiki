@@ -34,6 +34,9 @@ A raíz de esta auditoría, nace el proyecto [Calistenia Bolivia App](https://ww
 
 ## 4. Tecnologías Utilizadas
 - **Infraestructura:** [Linux](https://en.wikipedia.org/wiki/Linux), [Docker](https://www.docker.com/), [Micro servicios](https://microservices.io/).
+
+Si quieres mas información sobre nuestra infraestructura ingresa [aquí](Infraestructura).
+
 - **Lenguajes:** [Java](https://www.java.com/es/), [JavaScript](https://js.org/).
 - **Frameworks:** [React Native](https://reactnative.dev/), [Spring](https://spring.io/).
 - **Base de Datos:** [PostgreSQL](https://www.postgresql.org/).
