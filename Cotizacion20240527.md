@@ -19,9 +19,15 @@ Utilizar la integración QR con el Banco Ganadero para implementar un módulo de
 - 7) Certificado de conformidad del proyecto por parte de Calistenia Bolivia.
 
 ## Tiempo de desarrollo
-
+Se estima que el desarrollo completo del proyecto tomará aproximadamente y semanas.
+- 2 semanas para lanzamiento Beta 
+- 2 semanas de pruebas.
 
 ## Costo de desarrollo
-
+El costo total del desarrollo será de $600
+- $300 para inciar el desarrollo
+- $300 al obtener el certificado de conformidad pasadas las dos semanas de prueba.
 
 ## Recomendarciones 
+Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
+
