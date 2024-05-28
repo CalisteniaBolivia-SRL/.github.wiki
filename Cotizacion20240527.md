@@ -81,11 +81,13 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 
 
 ## Costo de desarrollo
-El costo total del desarrollo será de `$850`
-- `$450` para inciar el desarrollo
-- `$400` al obtener el certificado de conformidad pasadas las dos semanas de prueba.
+|Descripción|Monto|Estado|Fecha Pago|
+|-|-|-|-|
+|Inicio de proyecto|$450|Pendiente||
+|Fin de proyecto|$400|Pendiente||
+|**COSTO TOTAL**|**$850**|||
 
 
 ## Recomendarciones 
-Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
+Se recomienda que durante las dos semanas de pruebas se asigne la mayor cantidad de personal posible para asegurar la identificación y resolución de cualquier posible bug futuro. Esta asignación de recursos permitirá realizar pruebas exhaustivas y garantizar la estabilidad y fiabilidad del sistema antes de su lanzamiento en producción.
 
