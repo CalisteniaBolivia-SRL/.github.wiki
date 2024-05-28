@@ -24,9 +24,9 @@ Se estima que el desarrollo completo del proyecto tomará aproximadamente y sema
 - 2 semanas de pruebas.
 
 ## Costo de desarrollo
-El costo total del desarrollo será de $600
-- $300 para inciar el desarrollo
-- $300 al obtener el certificado de conformidad pasadas las dos semanas de prueba.
+El costo total del desarrollo será de $850
+- $450 para inciar el desarrollo
+- $400 al obtener el certificado de conformidad pasadas las dos semanas de prueba.
 
 ## Recomendarciones 
 Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
