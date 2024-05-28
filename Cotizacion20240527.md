@@ -10,7 +10,7 @@ El sistema Calistenia Bolivia cuenta con una integración QR con el Banco Ganade
 Utilizar la integración QR con el Banco Ganadero para implementar un módulo de pagos por medio de cajas en ATC.
 
 ## Objetivos específicos
-1) Realizar una GUI(Graphical User Interface)  para el cobro QR mediante Caja.
+1) Realizar una GUI (Graphical User Interface)  para el cobro QR mediante Caja.
 2) Desarrollar el Bak-end para la solicitud de la GUI.
 3) Verificar los ABM en la base de datos para asegurarse del buen almacenamiento de la información.
 4) Pruebas internas Servisofts.
@@ -19,14 +19,14 @@ Utilizar la integración QR con el Banco Ganadero para implementar un módulo de
 7) Certificado de conformidad del proyecto por parte de Calistenia Bolivia.
 
 ## Tiempo de desarrollo
-Se estima que el desarrollo completo del proyecto tomará aproximadamente y semanas.
+Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 semanas`.
 - 2 semanas para lanzamiento Beta 
 - 2 semanas de pruebas.
 
 ## Costo de desarrollo
-El costo total del desarrollo será de $850
-- $450 para inciar el desarrollo
-- $400 al obtener el certificado de conformidad pasadas las dos semanas de prueba.
+El costo total del desarrollo será de `$850`
+- `$450` para inciar el desarrollo
+- `$400` al obtener el certificado de conformidad pasadas las dos semanas de prueba.
 
 ## Recomendarciones 
 Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
