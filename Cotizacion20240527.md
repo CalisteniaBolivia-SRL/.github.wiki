@@ -2,6 +2,7 @@
 
 ## Introducción
 El sistema Calinistenia Bolivia necesita realziar el cobro QR desde una caja para el area de ATC.
+
 ![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/6c04b42d-ec40-4e6b-adc4-339ad00e0089)
 
 
