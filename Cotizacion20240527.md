@@ -50,7 +50,33 @@ El objetivo principal de este proyecto es utilizar la integración QR con el Ban
 
 
 ## Tiempo de desarrollo
-Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 semanas`.
+Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 semanas`. Este tiempo incluye el desarrollo, las pruebas y el lanzamiento en producción.
+
+### Desglose del Tiempo de Desarrollo:
+
+#### Semana 1:
+- Desarrollo de la Interfaz Gráfica de Usuario (GUI).
+- Integración inicial con la API del Banco Ganadero.
+- Pruebas preliminares para asegurar la funcionalidad básica.
+
+#### Semana 2:
+- Ajustes y refinamientos basados en los resultados de las pruebas preliminares.
+- Preparación del sistema para el lanzamiento Beta.
+- Implementación de ABM (Altas, Bajas y Modificaciones) en la base de datos.
+
+### Desglose del Tiempo de Desarrollo:
+
+#### Semana 3:
+- Realización de pruebas internas detalladas con el equipo de Servisofts.
+- Identificación y resolución de cualquier problema o bug.
+- Verificación de la integridad de los datos y la seguridad del sistema.
+
+#### Semana 4:
+- Pruebas internas con el equipo de Calistenia Bolivia.
+- Ajustes finales basados en la retroalimentación recibida.
+- Preparación para el lanzamiento en producción y monitoreo post-lanzamiento.
+
+
 - 2 semanas para lanzamiento Beta 
 - 2 semanas de pruebas.
 
@@ -58,6 +84,8 @@ Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 sem
 El costo total del desarrollo será de `$850`
 - `$450` para inciar el desarrollo
 - `$400` al obtener el certificado de conformidad pasadas las dos semanas de prueba.
+
+Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando que el sistema esté listo para ser utilizado de manera eficiente y segura en el entorno de producción.
 
 ## Recomendarciones 
 Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
