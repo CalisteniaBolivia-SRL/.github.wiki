@@ -89,5 +89,6 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 
 
 ## Recomendarciones 
-Se recomienda que durante las dos semanas de pruebas se asigne la mayor cantidad de personal posible para asegurar la identificación y resolución de cualquier posible bug futuro. Esta asignación de recursos permitirá realizar pruebas exhaustivas y garantizar la estabilidad y fiabilidad del sistema antes de su lanzamiento en producción.
+Se recomienda que durante las dos semanas de pruebas se asigne la mayor cantidad de personal posible para asegurar la identificación y resolución de cualquier posible bug futuro. 
+Esta asignación de recursos permitirá realizar pruebas exhaustivas y garantizar la estabilidad y fiabilidad del sistema antes de su lanzamiento en producción.
 
