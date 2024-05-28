@@ -11,34 +11,42 @@ Calistenia Bolivia actualmente cuenta con una integración QR con el Banco Ganad
 ## Objetivo General
 El objetivo principal de este proyecto es utilizar la integración QR con el Banco Ganadero para desarrollar un módulo de pagos que permita a los clientes realizar sus pagos mediante QR desde las cajas en el área de ATC.
 
-Desarrollar una Interfaz Gráfica de Usuario (GUI) para el cobro mediante QR en las cajas.
+## Objetivos Específicos
 
-Diseñar una interfaz intuitiva y fácil de usar para los cajeros y clientes.
-Asegurar que la interfaz cumpla con los estándares de usabilidad y accesibilidad.
-Desarrollar el Back-end para la solicitud de la GUI.
+### Desarrollar una Interfaz Gráfica de Usuario (GUI) para el cobro mediante QR en las cajas.
 
-Crear los servicios necesarios para gestionar las transacciones QR.
-Integrar estos servicios con la API del Banco Ganadero para procesar los pagos.
-Verificar los ABM (Altas, Bajas y Modificaciones) en la base de datos para asegurar el buen almacenamiento de la información.
+- Diseñar una interfaz intuitiva y fácil de usar para los cajeros y clientes.
+- Asegurar que la interfaz cumpla con los estándares de usabilidad y accesibilidad.
 
-Revisar y actualizar las estructuras de la base de datos según sea necesario.
-Implementar mecanismos de validación y auditoría para garantizar la integridad de los datos.
-Realizar pruebas internas con el equipo de Servisofts.
+### Desarrollar el Back-end para la solicitud de la GUI.
 
-Ejecutar pruebas de funcionalidad, rendimiento y seguridad.
-Resolver cualquier problema o bug que se identifique durante las pruebas.
-Realizar pruebas internas con el equipo de Calistenia Bolivia.
+- Crear los servicios necesarios para gestionar las transacciones QR.
+- Integrar estos servicios con la API del Banco Ganadero para procesar los pagos.
 
-Validar que el sistema cumple con los requisitos y expectativas del cliente.
-Realizar ajustes basados en la retroalimentación del equipo de Calistenia Bolivia.
-Lanzamiento en producción.
+### Verificar los ABM (Altas, Bajas y Modificaciones) en la base de datos para asegurar el buen almacenamiento de la información.
 
-Desplegar el sistema en el entorno de producción.
-Asegurar un monitoreo constante durante el lanzamiento inicial para identificar y resolver cualquier incidencia.
-Obtener el certificado de conformidad del proyecto por parte de Calistenia Bolivia.
+- Revisar y actualizar las estructuras de la base de datos según sea necesario.
+- Implementar mecanismos de validación y auditoría para garantizar la integridad de los datos.
 
-Asegurar que todos los objetivos y requerimientos del proyecto han sido cumplidos.
-Recibir la aprobación final por parte del cliente.
+### Realizar pruebas internas con el equipo de Servisofts.
+
+- Ejecutar pruebas de funcionalidad, rendimiento y seguridad.
+- Resolver cualquier problema o bug que se identifique durante las pruebas.
+
+### Realizar pruebas internas con el equipo de Calistenia Bolivia.
+
+- Validar que el sistema cumple con los requisitos y expectativas del cliente.
+- Realizar ajustes basados en la retroalimentación del equipo de Calistenia Bolivia.
+
+### Lanzamiento en producción.
+
+- Desplegar el sistema en el entorno de producción.
+- Asegurar un monitoreo constante durante el lanzamiento inicial para identificar y resolver cualquier incidencia.
+
+### Obtener el certificado de conformidad del proyecto por parte de Calistenia Bolivia.
+
+- Asegurar que todos los objetivos y requerimientos del proyecto han sido cumplidos.
+- Recibir la aprobación final por parte del cliente.
 
 
 ## Tiempo de desarrollo
