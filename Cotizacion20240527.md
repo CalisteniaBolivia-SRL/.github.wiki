@@ -80,12 +80,14 @@ Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 sem
 - 2 semanas para lanzamiento Beta 
 - 2 semanas de pruebas.
 
+Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando que el sistema esté listo para ser utilizado de manera eficiente y segura en el entorno de producción.
+
+
 ## Costo de desarrollo
 El costo total del desarrollo será de `$850`
 - `$450` para inciar el desarrollo
 - `$400` al obtener el certificado de conformidad pasadas las dos semanas de prueba.
 
-Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando que el sistema esté listo para ser utilizado de manera eficiente y segura en el entorno de producción.
 
 ## Recomendarciones 
 Se recomienda que durante las dos semanas de prueba se dedique la mayor cantidad de personal posible para asegurarnos de posibles bugs futuros.
