@@ -10,13 +10,13 @@ El sistema Calistenia Bolivia cuenta con una integración QR con el Banco Ganade
 Utilizar la integración QR con el Banco Ganadero para implementar un módulo de pagos por medio de cajas en ATC.
 
 ## Objetivos específicos
-- 1) Realizar una GUI(Graphical User Interface)  para el cobro QR mediante Caja.
-- 2) Desarrollar el Bak-end para la solicitud de la GUI.
-- 3) Verificar los ABM en la base de datos para asegurarse del buen almacenamiento de la información.
-- 4) Pruebas internas Servisofts.
-- 5) Pruebas internas Calistenia Bolivia.
-- 6) Lanzamiento en producción.
-- 7) Certificado de conformidad del proyecto por parte de Calistenia Bolivia.
+1) Realizar una GUI(Graphical User Interface)  para el cobro QR mediante Caja.
+2) Desarrollar el Bak-end para la solicitud de la GUI.
+3) Verificar los ABM en la base de datos para asegurarse del buen almacenamiento de la información.
+4) Pruebas internas Servisofts.
+5) Pruebas internas Calistenia Bolivia.
+6) Lanzamiento en producción.
+7) Certificado de conformidad del proyecto por parte de Calistenia Bolivia.
 
 ## Tiempo de desarrollo
 Se estima que el desarrollo completo del proyecto tomará aproximadamente y semanas.
