@@ -83,8 +83,8 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 ## Costo de desarrollo
 |Descripción|Monto|Estado|Fecha Pago|
 |-|-|-|-|
-|Inicio de proyecto|$450|Pendiente||
-|Fin de proyecto|$400|Pendiente||
+|Inicio de proyecto|$450|⚠️ Pendiente||
+|Fin de proyecto|$400|⚠️ Pendiente||
 |**COSTO TOTAL**|**$850**|||
 
 
