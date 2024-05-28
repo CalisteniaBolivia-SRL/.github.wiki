@@ -77,9 +77,6 @@ Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 sem
 - Preparación para el lanzamiento en producción y monitoreo post-lanzamiento.
 
 
-- 2 semanas para lanzamiento Beta 
-- 2 semanas de pruebas.
-
 Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando que el sistema esté listo para ser utilizado de manera eficiente y segura en el entorno de producción.
 
 
