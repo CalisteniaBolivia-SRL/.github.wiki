@@ -24,8 +24,9 @@ El ingeniero Álvaro Siles fue asignado para recuperar la integración.
    - Al ingresar con este usuario, se solicitó un cambio de contraseña a una de 8 dígitos. Al realizar el cambio, la cuenta fue bloqueada.
 
 ![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/5fbe9af3-3a58-4707-b4ea-1eeb689aa331)
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/4eafba13-835b-48eb-8e26-aff8dc3203a5)
 
 ## Conclusiones
 
 Es crucial asegurarse de utilizar las credenciales correctas y seguir los procedimientos de seguridad para evitar el bloqueo de cuentas. Se recomienda una revisión detallada de las credenciales y procedimientos de configuración para prevenir futuros problemas similares.
-![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/9a2d65d4-f42e-407b-882e-153fbcfe8cbe)
+ 
