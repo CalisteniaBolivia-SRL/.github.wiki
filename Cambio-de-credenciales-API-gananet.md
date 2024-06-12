@@ -17,6 +17,8 @@ El ingeniero Álvaro Siles fue asignado para recuperar la integración.
      - Usuario: 197094
      - Contraseña: xxxx
    - Al ingresar a la cuenta, no se pudo crear el perfil porque no era el usuario correcto.
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/9a835248-5da6-4667-b03b-0e62a4ba8a50)
+
 2. **Corrección de usuario**:
    - El Ing. Ruddy Paz proporcionó el usuario correcto, previamente utilizado para la configuración:
      - Usuario: 15651916
