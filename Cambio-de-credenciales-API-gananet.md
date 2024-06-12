@@ -1,22 +1,28 @@
 # Introducción
 
-se desconfiguro el serporqie
-se cayo 
+Hubo una desconfiguración en el servidor que ocasionó una caída del mismo. Al cambiar el directorio de Calistenia Bolivia, las credenciales de las cuentas bancarias fueron alteradas. Esto provocó que la integración con el Banco Ganadero no se completara correctamente.
 
-al cambiar de directorio de calistrneia bolivia se cambiaron las credenciales de las cuentas bancarias
-y esto ocxasio que no se integrague la conexziohn con el banco ganadero.
+## Objetivo
 
-## objetivo
+Reconfigurar la cuenta de Calistenia Bolivia con Gananet para restablecer la integración con el Banco Ganadero.
 
-es reconfigurar la configuracion la cuenta de calistenia boli9via con gananet
+## Desarrollo
 
-## desarrollo
+El ingeniero Álvaro Siles fue asignado para recuperar la integración.
 
-se asigna al ingeniro alvaro siles de recuperar la reintegracion
+### Procedimiento
 
-1. procedimiento
-- obetener las credendeciales de la cuenta ganet de calistrenia bolivia ingresar a la cuenta de gananet
-- la contadfora dayana nos otorgo la credenciales user 197094 pass xxxx
-- al ingresar a l cuenta, no se llego a crear el perfil porque no era el usuario correcto; porque no era el usuario para crear perfil 
-- el ing. ruddy paz me paso el usuario que anteriormente utilizo para configurar era usuario  15651916 pass xxxx
-- al ingresar con ese usuario me pidio que se cambiara la contraseña con 8 digitos, la cual al cambiar nos bloqueo la cuenta
+1. **Obtener las credenciales de la cuenta Gananet de Calistenia Bolivia**:
+   - La contadora Dayana nos proporcionó las credenciales: 
+     - Usuario: 197094
+     - Contraseña: xxxx
+   - Al ingresar a la cuenta, no se pudo crear el perfil porque no era el usuario correcto.
+2. **Corrección de usuario**:
+   - El Ing. Ruddy Paz proporcionó el usuario correcto, previamente utilizado para la configuración:
+     - Usuario: 15651916
+     - Contraseña: xxxx
+   - Al ingresar con este usuario, se solicitó un cambio de contraseña a una de 8 dígitos. Al realizar el cambio, la cuenta fue bloqueada.
+
+## Conclusiones
+
+Es crucial asegurarse de utilizar las credenciales correctas y seguir los procedimientos de seguridad para evitar el bloqueo de cuentas. Se recomienda una revisión detallada de las credenciales y procedimientos de configuración para prevenir futuros problemas similares.
