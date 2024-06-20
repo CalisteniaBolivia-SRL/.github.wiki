@@ -43,6 +43,8 @@ parámetros:
 - [4.- Especificaciones_Apis_QR_Actualizacion_Estado.pdf](https://github.com/user-attachments/files/15908673/4.-.Especificaciones_Apis_QR_Actualizacion_Estado.pdf)
 - [5.- Especificaciones_Apis_ReportesQr.pdf](https://github.com/user-attachments/files/15908674/5.-.Especificaciones_Apis_ReportesQr.pdf)
 
-
-
-
+### Contacto
+Personal de contacto del BCP.
+- Llerena Adrian Rodrigo <ALlerena@bcp.com.bo>
+- Zegada Roda Jose Miguel <JZegada@bcp.com.bo>
+- Gonzales Calderon Mariana Magaly <MGonzalesC@bcp.com.bo>
