@@ -8,7 +8,8 @@ Integración para la emision de QR del sistema Calistenia Bolivia por medio del 
 ## Objetivos
 
 ### Información de la API
-
+|||
+|--|--|
 |Título|Generación de QR v4|
 |Versión|4.0.0|
 |Protocolo|HTTPS|
