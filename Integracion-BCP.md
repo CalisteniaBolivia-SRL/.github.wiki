@@ -5,7 +5,10 @@
 ## Introducción
 Integración para la emision de QR del sistema Calistenia Bolivia por medio del banco BCP.
 
-## Objetivos
+## Objetivo
+Realizar y documentar los pasos a seguir para la integracion con la APA del BCP.
+
+## Desarrollo
 
 ### Información de la API
 |||
