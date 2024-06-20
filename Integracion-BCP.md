@@ -48,3 +48,11 @@ Personal de contacto del BCP.
 - Llerena Adrian Rodrigo <ALlerena@bcp.com.bo>
 - Zegada Roda Jose Miguel <JZegada@bcp.com.bo>
 - Gonzales Calderon Mariana Magaly <MGonzalesC@bcp.com.bo>
+
+## Tiempos
+
+El tiempo de desarrollo de la integración es de `2 meses` a partir de obtener los parámetros.
+
+## Costo
+
+El precio de la integración es de `$us 2.800,00`. No es necesario ningún firewall para la integración.
