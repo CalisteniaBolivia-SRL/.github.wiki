@@ -16,6 +16,15 @@ Integración para la emision de QR del sistema Calistenia Bolivia por medio del 
 |Sandbox URI|https://www99.bancred.com.bo/sandbox/api/v4/Qr/Generated|
 |Live URI|https://apis.bcp.com.bo/OpenAPI_Qr/WebApi_Qr/api/v4/Qr/Generated|
 
+Para el uso la API de generación de QR v4 se debe solicitar al BCP la generación de los siguientes
+parámetros:
+- Username
+- Password
+- appUserId
+- Certificado.Pfx (.Pem) y Password del Certificado
+- Cuenta de ahorro o corriente asociada a la Empresa
+
+
 
 
 ### Llenar los contratos correspondientes
