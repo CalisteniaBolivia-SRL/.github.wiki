@@ -7,6 +7,16 @@ Integración para la emision de QR del sistema Calistenia Bolivia por medio del 
 
 ## Objetivos
 
+### Información de la API
+
+|Título|Generación de QR v4|
+|Versión|4.0.0|
+|Protocolo|HTTPS|
+|Sandbox URI|https://www99.bancred.com.bo/sandbox/api/v4/Qr/Generated|
+|Live URI|https://apis.bcp.com.bo/OpenAPI_Qr/WebApi_Qr/api/v4/Qr/Generated|
+
+
+
 ### Llenar los contratos correspondientes
 - [Contrato de Recaudación - V1.2024.docx](https://github.com/user-attachments/files/15908632/Contrato.de.Recaudacion.-.V1.2024.docx)
 - [Anexo I Contrato de Recaudación - V1.2024.docx](https://github.com/user-attachments/files/15908642/Anexo.I.Contrato.de.Recaudacion.-.V1.2024.docx)
