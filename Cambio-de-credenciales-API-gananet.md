@@ -10,6 +10,11 @@ Reconfigurar la cuenta de Calistenia Bolivia con Gananet para restablecer la int
 
 El ingeniero Álvaro Siles fue asignado para recuperar la integración.
 
+### Manual de configuracion de la cuenta
+
+[Crear usuario Cobros QR.pdf](https://github.com/user-attachments/files/16135411/Crear.usuario.Cobros.QR.pdf)
+
+
 ### Procedimiento
 
 1. **Obtener las credenciales de la cuenta Gananet de Calistenia Bolivia**:
