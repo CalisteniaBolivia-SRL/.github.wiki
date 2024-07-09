@@ -60,7 +60,7 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 |**COSTO TOTAL**|**$850.00**|||
 
 
-## Recomendarciones 
+## Recomendaciones 
 Se recomienda que durante las dos semanas de pruebas se asigne la mayor cantidad de personal posible para asegurar la identificación y resolución de cualquier posible bug futuro. 
 Esta asignación de recursos permitirá realizar pruebas exhaustivas y garantizar la estabilidad y fiabilidad del sistema antes de su lanzamiento en producción.
 
