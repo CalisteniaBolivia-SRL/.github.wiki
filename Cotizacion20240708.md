@@ -28,7 +28,7 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 ### ⚙️🏦Asignación de `perfil Gananet` a la sucursal.
 
 - ✅ Una vez finalizado el módulo de de `perfil Gananet`, ninguna secursal tendrá un `perfil Gananet` asignado, por lo cual es necesario agregar a el panel administrativo un lugar donde se seleccione el `perfil Gananet` que utilizará cada sucursal.
-- ⏳ El tiempo será de un dia habil.
+- ⏳ El tiempo será de tres días habiles.
 
 
 
