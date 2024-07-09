@@ -23,41 +23,29 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 ### ⚙️ Creación del módulo de `perfil Gananet`.
 
 - ✅ Para que en un futuro cuando `Calistenia Bolivia` requiere agregar otra cuenta, no sea necesario un cobro por parte de la empresa `Servisofts` se debe crear un módulo de registro de `perfil Gananet`, de esta manera un ejecutivo de `Calistenia Bolivia` podrá registrar cobradores en Gananet y crear un perfil asignado a este en el panel administrativo de [calisteniabolivia.com](https://www.calisteniabolivia.com/).
+- ⏳ El tiempo será de seis días habiles.
 
 ### ⚙️🏦Asignación de `perfil Gananet` a la sucursal.
 
 - ✅ Una vez finalizado el módulo de de `perfil Gananet`, ninguna secursal tendrá un `perfil Gananet` asignado, por lo cual es necesario agregar a el panel administrativo un lugar donde se seleccione el `perfil Gananet` que utilizará cada sucursal.
 - ✅ Este desarrollo puede hacerlo `Calistenia Bolivia` ya que hace su equipo de sistema posee la capacidad de realizar este desarrollo.
 - ⚠️ En caso de no lograr el desarrollo `Servisofts` acompañará en la configuración por un costo.
+- ⏳ El tiempo será de un dia habil.
 
 
 
 ## Tiempo de desarrollo
-Se estima que el desarrollo completo del proyecto tomará aproximadamente `4 semanas`. Este tiempo incluye el desarrollo, las pruebas y el lanzamiento en producción.
+Se estima que el desarrollo completo del proyecto tomará aproximadamente `2 semanas`. Este tiempo incluye el desarrollo, las pruebas y el lanzamiento en producción.
 
 ### Desglose del Tiempo de Desarrollo:
 
 #### Semana 1:
-- Desarrollo de la Interfaz Gráfica de Usuario (GUI).
-- Integración inicial con la API del Banco Ganadero.
-- Pruebas preliminares para asegurar la funcionalidad básica.
+- Configuracion del perfil en [Gananet](https://www.bg.com.bo/canales-digitales/gananet/).
+- Creación del módulo `perfil Gananet`.
+- Modificar la Sucursal del panel administrativo para que se pueda seleccionar el perfil gananet a utilizar.
 
 #### Semana 2:
-- Ajustes y refinamientos basados en los resultados de las pruebas preliminares.
-- Preparación del sistema para el lanzamiento Beta.
-- Implementación de ABM (Altas, Bajas y Modificaciones) en la base de datos.
-
-### Desglose del Tiempo de Desarrollo:
-
-#### Semana 3:
-- Realización de pruebas internas detalladas con el equipo de Servisofts.
-- Identificación y resolución de cualquier problema o bug.
-- Verificación de la integridad de los datos y la seguridad del sistema.
-
-#### Semana 4:
-- Pruebas internas con el equipo de Calistenia Bolivia.
-- Ajustes finales basados en la retroalimentación recibida.
-- Preparación para el lanzamiento en producción y monitoreo post-lanzamiento.
+- Pruebas y gestion de consumo de recursos.
 
 
 Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando que el sistema esté listo para ser utilizado de manera eficiente y segura en el entorno de producción.
@@ -66,9 +54,10 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 ## Costo de desarrollo
 |Descripción|Monto|Estado|Fecha Pago|
 |-|-|-|-|
-|Inicio de proyecto|$450|⚠️ Pendiente||
-|Fin de proyecto|$400|⚠️ Pendiente||
-|**COSTO TOTAL**|**$850**|||
+|Apoyo en la configuración del Perfil Cobrador en Gananet|$450.00|⚠️ Pendiente||
+|Creación del módulo de `perfil Gananet`|$0.00|⚠️ Pendiente||
+|Modificación de la sucursal en el panel administrativo|$450.00|⚠️ Pendiente||
+|**COSTO TOTAL**|**$850.00**|||
 
 
 ## Recomendarciones 
