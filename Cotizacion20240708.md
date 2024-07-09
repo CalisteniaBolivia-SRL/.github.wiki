@@ -60,6 +60,6 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 Todos nuestros precios son facturados.
 
 ![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/13bc8335-04d6-49af-8c3d-9221f28a7326)
-![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/1a9a9145-0059-4d29-b8e4-1512a137d4b7)
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/1150c509-1e9a-49fd-99bc-762bb523ad91)
 ![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/1358aa66-eca7-4cb1-bfa5-4e06df98246b)
 
