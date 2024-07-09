@@ -28,8 +28,6 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 ### ⚙️🏦Asignación de `perfil Gananet` a la sucursal.
 
 - ✅ Una vez finalizado el módulo de de `perfil Gananet`, ninguna secursal tendrá un `perfil Gananet` asignado, por lo cual es necesario agregar a el panel administrativo un lugar donde se seleccione el `perfil Gananet` que utilizará cada sucursal.
-- ✅ Este desarrollo puede hacerlo `Calistenia Bolivia` ya que hace su equipo de sistema posee la capacidad de realizar este desarrollo.
-- ⚠️ En caso de no lograr el desarrollo `Servisofts` acompañará en la configuración por un costo.
 - ⏳ El tiempo será de un dia habil.
 
 
