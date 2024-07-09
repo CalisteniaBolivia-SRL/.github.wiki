@@ -17,7 +17,8 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 
 - ✅ El primer paso para la integración es tener configurado el Cobrador Qr en la plataforma [Gananet](https://www.bg.com.bo/canales-digitales/gananet/)
 - ✅ Esta configuración puede hacerla `Calistenia Bolivia` ya que hace poco tiempo ocurrió un prblema en la configuración de la cuenta y se solicitó a `Calistenia Bolivia` documentar la creación en el siguiente enlace [Link](https://github.com/CalisteniaBolivia-SRL/.github/wiki/Cambio-de-credenciales-API-gananet) (Documentación que quedó a medias).
-- ✅ En caso de no lograr la intecración `Servisofts` acompañará en la configuración por un costo.
+- ⚠️ En caso de no lograr la intecración `Servisofts` acompañará en la configuración por un costo.
+- ⏳ El tiempo será de un dia habil.
 
 ### ⚙️ Creación del módulo de `perfil Gananet`.
 
@@ -27,7 +28,7 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 
 - ✅ Una vez finalizado el módulo de de `perfil Gananet`, ninguna secursal tendrá un `perfil Gananet` asignado, por lo cual es necesario agregar a el panel administrativo un lugar donde se seleccione el `perfil Gananet` que utilizará cada sucursal.
 - ✅ Este desarrollo puede hacerlo `Calistenia Bolivia` ya que hace su equipo de sistema posee la capacidad de realizar este desarrollo.
-- ✅ En caso de no lograr el desarrollo `Servisofts` acompañará en la configuración por un costo.
+- ⚠️ En caso de no lograr el desarrollo `Servisofts` acompañará en la configuración por un costo.
 
 
 
