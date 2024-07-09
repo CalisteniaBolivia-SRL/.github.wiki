@@ -19,11 +19,11 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 - ✅ Esta configuración puede hacerla `Calistenia Bolivia` ya que hace poco tiempo ocurrió un prblema en la configuración de la cuenta y se solicitó a `Calistenia Bolivia` documentar la creación en el siguiente enlace [Link](https://github.com/CalisteniaBolivia-SRL/.github/wiki/Cambio-de-credenciales-API-gananet) (Documentación que quedó a medias).
 - ✅ En caso de no lograr la intecración `Servisofts` acompañará en la configuración por un costo.
 
-### Creación del módulo de `perfil Gananet`.
+### ⚙️ Creación del módulo de `perfil Gananet`.
 
 - ✅ Para que en un futuro cuando `Calistenia Bolivia` requiere agregar otra cuenta, no sea necesario un cobro por parte de la empresa `Servisofts` se debe crear un módulo de registro de `perfil Gananet`, de esta manera un ejecutivo de `Calistenia Bolivia` podrá registrar cobradores en Gananet y crear un perfil asignado a este en el panel administrativo de [calisteniabolivia.com](https://www.calisteniabolivia.com/).
 
-### Asignación de `perfil Gananet` a la sucursal.
+### ⚙️🏦Asignación de `perfil Gananet` a la sucursal.
 
 - ✅ Una vez finalizado el módulo de de `perfil Gananet`, ninguna secursal tendrá un `perfil Gananet` asignado, por lo cual es necesario agregar a el panel administrativo un lugar donde se seleccione el `perfil Gananet` que utilizará cada sucursal.
 - ✅ Este desarrollo puede hacerlo `Calistenia Bolivia` ya que hace su equipo de sistema posee la capacidad de realizar este desarrollo.
