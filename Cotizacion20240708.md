@@ -57,8 +57,9 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 |Asignación de `perfil Gananet` a la sucursal|$700.00|⚠️ Pendiente||
 |**COSTO TOTAL**|**$850.00**|||
 
+Todos nuestros precios son facturados.
 
-## Recomendaciones 
-Se recomienda que durante las dos semanas de pruebas se asigne la mayor cantidad de personal posible para asegurar la identificación y resolución de cualquier posible bug futuro. 
-Esta asignación de recursos permitirá realizar pruebas exhaustivas y garantizar la estabilidad y fiabilidad del sistema antes de su lanzamiento en producción.
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/13bc8335-04d6-49af-8c3d-9221f28a7326)
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/b441e14c-630a-4a7e-8f3b-6a75c0c8025a)
+![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/7370358/1358aa66-eca7-4cb1-bfa5-4e06df98246b)
 
