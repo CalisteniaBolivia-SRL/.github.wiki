@@ -55,7 +55,7 @@ Este cronograma permite un desarrollo ágil y enfocado en la calidad, asegurando
 |Apoyo en la configuración del Perfil Cobrador en Gananet|$450.00|⚠️ Pendiente||
 |Creación del módulo de `perfil Gananet`|$1000.00|⚠️ Pendiente||
 |Asignación de `perfil Gananet` a la sucursal|$700.00|⚠️ Pendiente||
-|**COSTO TOTAL**|**$850.00**|||
+|**COSTO TOTAL**|**$2150.00**|||
 
 Todos nuestros precios son facturados.
 
