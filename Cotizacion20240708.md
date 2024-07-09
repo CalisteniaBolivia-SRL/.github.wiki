@@ -13,7 +13,7 @@ El objetivo principal de este proyecto es utilizar la integración QR con el `Ba
 
 ## Objetivos Específicos
 
-### Registro de cobrador en Gananet.
+### 👤 Registro de cobrador en Gananet.
 
 - ✅ El primer paso para la integración es tener configurado el Cobrador Qr en la plataforma [Gananet](https://www.bg.com.bo/canales-digitales/gananet/)
 - ✅ Esta configuración puede hacerla `Calistenia Bolivia` ya que hace poco tiempo ocurrió un prblema en la configuración de la cuenta y se solicitó a `Calistenia Bolivia` documentar la creación en el siguiente enlace [Link](https://github.com/CalisteniaBolivia-SRL/.github/wiki/Cambio-de-credenciales-API-gananet) (Documentación que quedó a medias).
