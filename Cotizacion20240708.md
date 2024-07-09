@@ -6,7 +6,7 @@
 El sistema de `Calistenia Bolivia` necesita implementar una cuenta diferente cobro QR para las diferentes sucursales. Este documento detalla los antecedentes, objetivos y pasos necesarios para llevar a cabo este desarrollo, así como el tiempo y costo estimados.
 
 ## Antecedentes
-`Calistenia Bolivia` actualmente cuenta con una integración QR con el Banco Ganadero, la cual se utiliza para realizar cobros mediante la aplicación móvil de la empresa. Con el fin de tener más organizado el dinero, se requiere poder configurar diferentes cuentas bancarias y asignarlas a las direfentes sucursales.
+`Calistenia Bolivia` actualmente cuenta con una integración QR con el `Banco Ganadero`, la cual se utiliza para realizar cobros mediante la aplicación móvil de la empresa. Con el fin de tener más organizado el dinero, se requiere poder configurar diferentes cuentas bancarias y asignarlas a las direfentes sucursales.
 
 ## Objetivo General
 El objetivo principal de este proyecto es utilizar la integración QR con el Banco Ganadero para desarrollar un módulo de gestion de cobros. Que permits solicitar y distribuir los cobros de las diferents sucursales en las distintas cuentas del banco Ganadero. 
