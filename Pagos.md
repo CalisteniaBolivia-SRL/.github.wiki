@@ -20,7 +20,7 @@
 |Jun-24|10/07/2024|          | $us 300|❌|
 |Jul-24|10/08/2024|          | $us 300||
 
-## PLan de pagos
+## Plan de pagos
 
 |Estado|Fecha a pagar  | Fecha de pago | Monto |  # Autorizacion |  
 |----------|-------------------| ---------- |  --------- |  --------- |  
