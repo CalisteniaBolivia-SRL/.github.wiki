@@ -6,7 +6,7 @@
 
 ## Servidores
 
-|estado|Mes uso|fecha pagar|fecha pago |monto|
+|estado|Mes_uso|fecha pagar|fecha pago |monto|
 |-----|-----|-----------|-----|------|
 |✅|Sep-23|10/10/2023|08/11/2023| $us 300|
 |✅|Oct-23|10/11/2023|14/12/2023| $us 300|
