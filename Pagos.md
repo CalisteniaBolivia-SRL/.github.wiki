@@ -3,6 +3,7 @@
 |estado|Dominio|fecha|monto|
 |-----|-----|-----|-----|
 |✅|calisteniabolivia.com|03/09/2023| Bs 154,52|
+|❌|calisteniabolivia.com|29/10/2024| Bs 154,52|
 
 ## Servidores
 
