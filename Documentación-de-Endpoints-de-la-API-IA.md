@@ -108,6 +108,65 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/clientes
 --header 'Authorization: Uplabsai123.'
 ```  
 
+
+
+ 
+---
+
+ 
+#### 7. Obtener Información de un Usuario por Teléfono
+
+Este endpoint devolverá la información completa de un usuario específico identificado por su número de teléfono.
+
+**Endpoint:**  
+`GET /getUserPhone`  
+
+**Parámetros:**  
+- `telefono`: El número de teléfono del usuario (identificador único).  
+
+**Ejemplo de solicitud:**  
+```bash
+curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserPhone?telefono=+59169055412' \
+--header 'Authorization: Uplabsai123.'
+```
+
+---
+
+#### 8. Obtener Información de un Usuario por Correo Electrónico
+
+Este endpoint devolverá la información completa de un usuario específico identificado por su correo electrónico.
+
+**Endpoint:**  
+`GET /getUserEmail`  
+
+**Parámetros:**  
+- `correo`: El correo electrónico del usuario (identificador único).  
+
+**Ejemplo de solicitud:**  
+```bash
+curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserEmail?correo=ruddypazd@gmail.com' \
+--header 'Authorization: Uplabsai123.'
+```
+
+---
+
+#### 9. Obtener Información de un Usuario por Cédula de Identidad (CI)
+
+Este endpoint devolverá la información completa de un usuario específico identificado por su cédula de identidad (CI).
+
+**Endpoint:**  
+`GET /getUserCi`  
+
+**Parámetros:**  
+- `ci`: La cédula de identidad del usuario (identificador único).  
+
+**Ejemplo de solicitud:**  
+```bash
+curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserCi?ci=8943861' \
+--header 'Authorization: Uplabsai123.'
+```
+
+
 ---
 
 ### Notas Importantes  
