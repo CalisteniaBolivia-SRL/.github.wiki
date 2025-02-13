@@ -169,6 +169,63 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserC
 
 ---
 
+ 
+
+#### 10. Generar Código QR para Pago de Paquete  
+
+Este endpoint genera un código QR que permite proceder con el pago de un paquete en la empresa **Calistenia Bolivia**. Se debe enviar la información del paquete y el usuario.  
+
+**Endpoint:**  
+`POST /generarQr`  
+
+**Parámetros (Body en formato JSON):**  
+```json
+{
+  "component": "paqueteVentaUsuario",
+  "version": "2.0.45",
+  "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
+  "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
+  "key_usuario": "fad45bc1-015a-48e9-9e7a-1162daaad707",
+  "nit": "8943861",
+  "razon_social": "cocacola",
+  "correos": ["alvarosiles1@gmail.com"]
+}
+```  
+
+**Ejemplo de solicitud:**  
+```bash
+curl --location --request POST 'https://calistenia.servisofts.com/images/rest/uplabsai/generarQr' \
+--header 'Authorization: Uplabsai123.' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+  "component": "paqueteVentaUsuario",
+  "version": "2.0.45",
+  "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
+  "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
+  "key_usuario": "fad45bc1-015a-48e9-9e7a-1162daaad707",
+  "nit": "8943861",
+  "razon_social": "cocacola",
+  "correos": ["alvarosiles1@gmail.com"]
+}'
+```  
+
+**Respuesta esperada:**  
+```json
+{
+  "estado": "exito",
+  "qrid": "2af6109c-0ac7-49db-9e3d-f713db01b0af",
+  "qr_url": "https://calistenia.servisofts.com/qr/2af6109c-0ac7-49db-9e3d-f713db01b0af"
+}
+```  
+
+**Notas:**  
+- El `qrid` es el identificador único del QR generado.  
+- La `qr_url` es el enlace al código QR que se usará para proceder con el pago.  
+
+---
+
+ 
+
 ### Notas Importantes  
 1. **Reemplazo de Parámetros:**  
    - Sustituye `key_usuario` y `key_paquete_venta` con valores válidos antes de realizar las solicitudes.  
