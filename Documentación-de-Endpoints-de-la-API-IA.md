@@ -171,12 +171,12 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserC
 
  
 
-#### 10. Generar Código QR para Pago de Paquete  
+#### 10. Generar Código QR  
 
 Este endpoint genera un código QR que permite proceder con el pago de un paquete en la empresa **Calistenia Bolivia**. Se debe enviar la información del paquete y el usuario.  
 
 **Endpoint:**  
-`POST /generarQr`  
+`POST /solicitud_compra`  
 
 **Parámetros (Body en formato JSON):**  
 ```json
@@ -211,20 +211,59 @@ curl --location --request POST 'https://calistenia.servisofts.com/images/rest/up
 
 **Respuesta esperada:**  
 ```json
-{
-  "estado": "exito",
-  "qrid": "2af6109c-0ac7-49db-9e3d-f713db01b0af",
-  "qr_url": "https://calistenia.servisofts.com/qr/2af6109c-0ac7-49db-9e3d-f713db01b0af"
-}
+
+{"component":"paqueteVentaUsuario","estado":"exito","key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","correos":["alvarosiles1@gmail.com"],"data":{"estado":1,"key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","fecha_inicio":"2025-02-13T14:25:29.00092","fecha_on":"2025-02-13T14:25:29.00092","fecha_vencimiento":"2025-02-14T14:25:29.92","key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","qrid":"25021301018000119157","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","fecha_pago":null,"monto":40,"correos":["alvarosiles1@gmail.com"],"nit":"8943861","qrImage":"xxxxx","key":"f8776ced-cc1f-4306-8864-88b2380cbfbf"},"key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","nit":"8943861","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","version":"2.0.45"}
+ 
 ```  
-
-**Notas:**  
-- El `qrid` es el identificador único del QR generado.  
-- La `qr_url` es el enlace al código QR que se usará para proceder con el pago.  
-
 ---
 
  
+
+#### 11. Verificar Pago de Paquete  
+
+Este endpoint permite verificar si un paquete ha sido pagado o aún está pendiente. Se consulta mediante el identificador único del código QR (`qrid`).  
+
+**Endpoint:**  
+`GET /verificar_pago`  
+
+**Parámetros:**  
+- `qrid` *(string, requerido)*: Identificador único del código QR generado para el pago.  
+
+**Ejemplo de solicitud:**  
+```bash
+curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/verificar_pago?qrid=25021301018000120133' \
+--header 'Authorization: Uplabsai123.'
+```  
+
+**Ejemplo de respuesta:**  
+
+- **Pago confirmado:** Si el paquete ha sido pagado, la respuesta incluirá una `fecha_pago`.  
+```json
+{
+  "qrid": "25021301018000120133",
+  "estado": "pagado",
+  "fecha_pago": "2025-02-13T15:30:00.000Z"
+}
+```
+  
+- **Pago pendiente:** Si el paquete aún no ha sido pagado, el campo `fecha_pago` estará vacío o nulo.  
+```json
+{
+  "qrid": "25021301018000125380",
+  "estado": "pendiente",
+  "fecha_pago": null
+}
+```
+
+**Notas:**  
+- Un `qrid` con `fecha_pago` distinta de `null` indica que el pago ha sido realizado con éxito.  
+- Si `fecha_pago` es `null`, el pago sigue pendiente y el usuario debe completarlo.  
+
+---
+
+
+ 
+---
 
 ### Notas Importantes  
 1. **Reemplazo de Parámetros:**  
