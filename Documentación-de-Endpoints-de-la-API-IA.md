@@ -181,7 +181,6 @@ Este endpoint genera un código QR que permite proceder con el pago de un paquet
 **Parámetros (Body en formato JSON):**  
 ```json
 {
-  "component": "paqueteVentaUsuario",
   "version": "2.0.45",
   "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
   "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
@@ -198,7 +197,6 @@ curl --location --request POST 'https://calistenia.servisofts.com/images/rest/up
 --header 'Authorization: Uplabsai123.' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-  "component": "paqueteVentaUsuario",
   "version": "2.0.45",
   "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
   "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
@@ -212,7 +210,7 @@ curl --location --request POST 'https://calistenia.servisofts.com/images/rest/up
 **Respuesta esperada:**  
 ```json
 
-{"component":"paqueteVentaUsuario","estado":"exito","key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","correos":["alvarosiles1@gmail.com"],"data":{"estado":1,"key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","fecha_inicio":"2025-02-13T14:25:29.00092","fecha_on":"2025-02-13T14:25:29.00092","fecha_vencimiento":"2025-02-14T14:25:29.92","key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","qrid":"25021301018000119157","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","fecha_pago":null,"monto":40,"correos":["alvarosiles1@gmail.com"],"nit":"8943861","qrImage":"xxxxx","key":"f8776ced-cc1f-4306-8864-88b2380cbfbf"},"key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","nit":"8943861","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","version":"2.0.45"}
+{"estado":"exito","key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","correos":["alvarosiles1@gmail.com"],"data":{"estado":1,"key_usuario":"fad45bc1-015a-48e9-9e7a-1162daaad707","fecha_inicio":"2025-02-13T14:25:29.00092","fecha_on":"2025-02-13T14:25:29.00092","fecha_vencimiento":"2025-02-14T14:25:29.92","key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","qrid":"25021301018000119157","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","fecha_pago":null,"monto":40,"correos":["alvarosiles1@gmail.com"],"nit":"8943861","qrImage":"xxxxx","key":"f8776ced-cc1f-4306-8864-88b2380cbfbf"},"key_paquete":"397c3437-8237-44b2-9f6b-38e1f8e847d9","nit":"8943861","razon_social":"cocacola","key_sucursal":"ff7f8192-ff66-4e97-8a8e-23daefe57743","version":"2.0.45"}
  
 ```  
 ---
