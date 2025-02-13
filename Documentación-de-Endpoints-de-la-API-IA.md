@@ -181,7 +181,7 @@ Este endpoint genera un código QR que permite proceder con el pago de un paquet
 **Parámetros (Body en formato JSON):**  
 ```json
 {
-  "version": "2.0.45",
+  "version": "uplabs",
   "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
   "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
   "key_usuario": "fad45bc1-015a-48e9-9e7a-1162daaad707",
@@ -197,7 +197,7 @@ curl --location --request POST 'https://calistenia.servisofts.com/images/rest/up
 --header 'Authorization: Uplabsai123.' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-  "version": "2.0.45",
+  "version": "uplabs",
   "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
   "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
   "key_usuario": "fad45bc1-015a-48e9-9e7a-1162daaad707",
