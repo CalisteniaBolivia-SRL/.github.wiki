@@ -198,7 +198,6 @@ curl -X POST 'https://calistenia.servisofts.com/images/rest/uplabsai/solicitud_c
 -H 'Authorization: Uplabsai123.' \
 -H 'Content-Type: application/json' \
 -d '{
-  "component": "paqueteVentaUsuario",
   "version": "2.0.45",
   "key_paquete": "397c3437-8237-44b2-9f6b-38e1f8e847d9",
   "key_sucursal": "ff7f8192-ff66-4e97-8a8e-23daefe57743",
