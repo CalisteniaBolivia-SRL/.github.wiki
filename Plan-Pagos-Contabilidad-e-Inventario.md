@@ -4,6 +4,7 @@
 |-------------|-------------|
 |Contabilidad |Bs. 40.300,00|
 |Inventario   |Bs.  5.000,00|
+|**Total**        |**Bs. 45.300,00**|
 
 
 Estado | Cuota | Fecha de pago | monto | Moneda
