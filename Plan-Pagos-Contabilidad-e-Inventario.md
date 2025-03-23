@@ -6,7 +6,6 @@ Cada company en el sistema calistenia tendra separado todo lo que actualmente ti
 
 Pudiendo llevar a cabo todas las transacciones del sistema actual de Calistenia Bolivia, en diferentes companys.
 
-Todas las companys podran publicar y ver las diferentes sucursales y companys de calistenia.
 
 ## Exepciones
 
