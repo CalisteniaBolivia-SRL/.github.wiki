@@ -5,7 +5,9 @@
 |Contabilidad |Bs. 40.300,00|
 |Inventario   |Bs.  5.000,00|
 |**Total**        |**Bs. 45.300,00**|
-
+|Pago 1   |Bs.  10.000,00|
+|Pago 2   |Bs.   4.000,00|
+|**Total**        |**Bs. 31.300,00**|
 
 Estado | Cuota | Fecha de pago | monto | Moneda
 -- | -- | -- | -- | --
