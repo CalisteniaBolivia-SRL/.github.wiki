@@ -1,5 +1,20 @@
 ## Trato con Jose Miguel Parada
 
+Este monto incluye la contabilidad, e inventario, en el sistema de calistenia, logrando crear diferentes companys.
+
+Cada company en el sistema calistenia tendra separado todo lo que actualmente tiene el sistema calistenia.
+
+Pudiendo llevar a cabo todas las transacciones del sistema actual de Calistenia Bolivia, en diferentes companys.
+
+Todas las companys podran publicar y ver las diferentes sucursales y companys de calistenia.
+
+## Exepciones
+
+- No incluye el monto de integracion con bancos por company para las ventas desde la app.
+- No incluye integracion con facturacion por company.
+
+
+
 |Descripcion  |monto        |
 |-------------|-------------|
 |Contabilidad |Bs. 40.300,00|
