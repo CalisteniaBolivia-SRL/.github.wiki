@@ -11,8 +11,7 @@ Pudiendo llevar a cabo todas las transacciones del sistema actual de Calistenia 
 
 - No incluye el monto de integracion con bancos por company para las ventas desde la app.
 - No incluye integracion con facturacion por company.
-
-
+- Incluye todos los reportes contables y si falta alguno te lo hacemos sin nigun costo.
 
 |Descripcion  |monto        |
 |-------------|-------------|
