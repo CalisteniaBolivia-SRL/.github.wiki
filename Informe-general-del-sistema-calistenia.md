@@ -200,8 +200,8 @@ Registro y modificacion de entrenadores, los mismos aparecen en la app de Calist
 
 
 ### Molinetes
+![image](https://github.com/user-attachments/assets/de5a5f7f-c40a-456d-ba2a-8aa8fdc2be8e)
 
-![image](https://github.com/user-attachments/assets/795c88ac-f899-418e-910a-17c30d56312e)
 
 
 Modulo de molinetes, se registran los diferentes molinetes ZKteco de las sucursales para que al registrar un usuario ingrese al molinete y cuando su pateque se vensa se quite del molinete.
