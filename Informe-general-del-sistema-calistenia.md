@@ -1,11 +1,23 @@
 # Bienvenido
 
+A continuacion mostramos un resumen general del sistema Calistenia Bolivia.
+
+
+![image](https://github.com/user-attachments/assets/dff38019-8590-4e07-9936-d3087fccce35)
+
+
 ## Modulos del sistema
 
 ![image](https://github.com/user-attachments/assets/0c9bddd5-2b6d-4fec-9f24-367291883528)
 
 
 ### DashBoard
+
+![image](https://github.com/user-attachments/assets/6755931b-2ba0-4cd2-825a-bcbc3dcbb450)
+![image](https://github.com/user-attachments/assets/fc8ad8ca-176c-4406-a75d-d9c311aa8668)
+![image](https://github.com/user-attachments/assets/959f7ccf-c3ee-4632-aa4f-226a6e5e404b)
+![image](https://github.com/user-attachments/assets/0d86b198-f558-417a-acf5-5f814e499577)
+
 
 Vista general de indicadores clave: ingresos, ventas, asistencia, uso de servicios.
 
