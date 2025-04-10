@@ -44,14 +44,31 @@ Reporte que muestra los paquetes vendidos y sus facturas con el (SIAT)
  
 #### Ingresos y egresos mensuales
 
+![image](https://github.com/user-attachments/assets/adaae333-eb29-4a77-a206-9654c9e60718)
+
+Reporte de ingresos mansuales
 
 #### Reporte de Bancos
 
+
+
 #### Estados financieros
+
+![image](https://github.com/user-attachments/assets/f53a9350-60ab-47d9-8013-50b92bda9292)
+
+Muestra el estado actual de las finanzas de la empresa
 
 #### Proroga
 
+![image](https://github.com/user-attachments/assets/39f13f61-1898-499d-88cf-c1d6a01f0d49)
+
+Muestra detalle de casos especiales con los clientes.
+
 #### Paquetes vendidos
+
+![image](https://github.com/user-attachments/assets/57ab72a2-499a-4f26-ae6c-18688b156f25)
+
+Listado de paquetes vendidos entre fechas
 
 
 ### Bancos
