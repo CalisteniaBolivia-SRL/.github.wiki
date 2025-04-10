@@ -232,4 +232,6 @@ Realizar compra de otros insumos por QR.
  
 
 
+Todo lo que guste saber del sistema de Calistenia Bolivia podra encontrarlo en la wiki.
 
+Saludos
