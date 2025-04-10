@@ -60,9 +60,6 @@ Reporte que muestra los paquetes vendidos y sus facturas con el (SIAT)
 
 Reporte de ingresos mansuales
 
-#### Reporte de Bancos
-
-
 
 #### Estados financieros
 
@@ -110,6 +107,13 @@ Modulo de emision y reporte de facturas en el SIAT
 ### Contabilidad
 
 ![image](https://github.com/user-attachments/assets/29af7fbb-4a60-4722-9b3a-7cf4bc8567de)
+
+![image](https://github.com/user-attachments/assets/701070bb-8a84-4a38-8ddb-e31e809e113f)
+
+Debido a que nuestro PUC esta vacio no podemos mostrar los repotes.
+
+![image](https://github.com/user-attachments/assets/511241d8-70f2-4554-99dd-3068c08f7d95)
+
 
 Modulo contable con los reportes basicos contables.
 
