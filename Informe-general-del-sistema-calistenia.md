@@ -64,56 +64,155 @@ Modulo que permite creacion de bancos y cuentas, asi como moviento entre cuentas
 
 ### Empresa
 
+Modulo que permite la creacion de nuevas Organizaciones y monedas que usaran las mismas.
+
+![image](https://github.com/user-attachments/assets/435c61d4-a901-4ef9-b5a0-ef4d81ba7e42)
+
+![image](https://github.com/user-attachments/assets/a6d04c04-e8de-498b-947a-923c3f040c2c)
+
 
 ### Facturación
+
+Modulo de emision y reporte de facturas en el SIAT
+
+![image](https://github.com/user-attachments/assets/598518eb-088b-4e95-b396-6aa9b4e8e021)
 
 
 ### Contabilidad
 
+![image](https://github.com/user-attachments/assets/29af7fbb-4a60-4722-9b3a-7cf4bc8567de)
 
-### Activos
+Modulo contable con los reportes basicos contables.
+
+### Clientes Activos
+
+![image](https://github.com/user-attachments/assets/18e3e82e-99b1-47f0-a7c0-fbdfeb58a058)
+
+Muestra la lista de clientes que tienen un paquete activo y el tiempo que les queda para vencer.
+
+
+![image](https://github.com/user-attachments/assets/9895547c-f623-4fb1-84df-abe2b5516631)
+
+Tambien se ve la lista de becados.
 
 
 ### Ventas
 
+Muestra la lista de leads registrados para relizar una venta.
+
+![image](https://github.com/user-attachments/assets/b3e50360-a57e-4a68-9ef0-7b4424b5424d)
+
+![image](https://github.com/user-attachments/assets/adab71f0-8514-4eb4-b2be-1b97c373c68d)
+
+Se puede realizar una venta a uno o varios usuarios simultaneamente,
 
 ### Inversiones
+
+![image](https://github.com/user-attachments/assets/e8b98a3b-545a-48a8-8353-421a02e6c594)
+
+Modulo para que otras personas puedan invertir en la emrpesa.
+
+![image](https://github.com/user-attachments/assets/e1634cc6-5451-419e-a60c-940719c7f79d)
 
 
 ### Sucursales
 
+![image](https://github.com/user-attachments/assets/fe7c86d7-3c01-4bc4-bca5-36f6dd14efbd)
+
+Permite crear nuevas sucursales, parametrizar las cuentas hacia donde ira la transaccion autometica de las ventas, y permite parametrizar la forma en que los usuarios podran ver la sucursal desde la App de calistenia.
+
+
 
 ### Caja
+
+![image](https://github.com/user-attachments/assets/cb8a347e-ff33-4ae9-a189-2f97fde84011)
+
+![image](https://github.com/user-attachments/assets/0d6295a3-8e3b-4e88-bfd4-713f77c861fa)
+
+Modulo de caja, aqui se realizan ingresos, egresos y cierres de cajas.
 
 
 ### Fidelización
 
+![image](https://github.com/user-attachments/assets/db658d22-8daa-430b-9565-d5f7d5f95828)
+
+Modulo de fidelizacion de clientes, cumpleneros etc.
+
 
 ### Paquetes
 
+![image](https://github.com/user-attachments/assets/ed8e7e89-a631-42e9-8c87-d3fc629ff2b3)
 
-### Grupo Ventas
+Crear editar pausar paquetes crear paquetes multiusuarios cambiar precios y promociones.
+
+Paquetes por sucursal o multisucursal.
 
 
 ### Servicios 
 
+![image](https://github.com/user-attachments/assets/b10d6993-9292-4284-8e8e-6d2d3184e088)
+
+Otros servicios que brinda la empresa.
+
 
 ### Roles
+
+![image](https://github.com/user-attachments/assets/8324bbf5-a0bd-4158-ba23-7e9f66d976d0)
+
+Modulo general de roles y permisos
 
 
 ### Entrenadores
 
+![image](https://github.com/user-attachments/assets/268b885b-d16a-441e-943b-8347a1589ee9)
+
+Registro y modificacion de entrenadores, los mismos aparecen en la app de Calistenia segun su sucrsal asiganada.
+
+
 
 ### Molinetes
 
+![image](https://github.com/user-attachments/assets/795c88ac-f899-418e-910a-17c30d56312e)
 
-### Atención al cliente (Atc)
+
+Modulo de molinetes, se registran los diferentes molinetes ZKteco de las sucursales para que al registrar un usuario ingrese al molinete y cuando su pateque se vensa se quite del molinete.
+
 
 
 ### Ajustes
 
+![image](https://github.com/user-attachments/assets/b44c9c4e-e28c-4704-b189-2f0bc1e05d23)
+
+
+Ajustes del perfil para cambiar la foto de perfil y demas datos.
+
 
 ### Manual de uso
 
+![image](https://github.com/user-attachments/assets/a3696efe-db8c-4aed-8040-bd1821c32abf)
 
-### Mi perfil
+
+
+### Atc
+
+![image](https://github.com/user-attachments/assets/08c0b69d-ab41-4f72-8b71-94e7119e1583)
+
+
+Al igual que los entrenadores se registra el personal de atencion al cliente
+
+
+### App red social
+
+![image](https://github.com/user-attachments/assets/e91dce5c-e03a-4078-837f-50b23d77e9a8)
+
+
+En la app RedSocial los clientes de calistenia pueden ingresar realizar publicaciones, dar likes, comentar, conocer otros integrantes.
+
+Realizar compra de paquetes por QR
+
+Realizar compra de otros insumos por QR.
+
+ 
+
+
+
