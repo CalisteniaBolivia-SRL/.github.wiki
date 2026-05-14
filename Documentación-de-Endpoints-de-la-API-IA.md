@@ -8,7 +8,7 @@
 - **Autorización:**  
   - **Método:** API Key  
   - **Clave (Key):** `Authorization`  
-  - **Valor (Value):** `Uplabsai123.`  
+  - **Valor (Value):** `XXX`  
 
 ---
 
@@ -22,12 +22,12 @@ Este endpoint devuelve la información completa de un usuario específico identi
 `GET /getUser`  
 
 **Parámetros:**  
-- `key_usuario`: Identificador único del usuario.  
+cador único del usuario.  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUser?key_usuario=fad45bc1-015a-48e9-9e7a-1162daaad707' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 ---
@@ -36,13 +36,13 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUser?
 
 Este endpoint retorna una lista de todos los usuarios registrados en el sistema. Es útil para administrar y visualizar todos los usuarios disponibles.  
 
-**Endpoint:**  
+
 `GET /usuarios`  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/usuarios' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 ---
@@ -55,12 +55,12 @@ Este endpoint devuelve información detallada de una venta específica, incluyen
 `GET /comprobante`  
 
 **Parámetros:**  
-- `key_paquete_venta`: Identificador único del paquete de venta.  
+entificador único del paquete de venta.  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/comprobante?key_paquete_venta=434e53de-153a-4424-a5a7-ddf3171d8acd' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 ---
@@ -69,13 +69,13 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/comproba
 
 Este endpoint devuelve todos los paquetes disponibles para la venta en cada sucursal. Es útil para consultar las opciones de paquetes activos en las cajas.  
 
-**Endpoint:**  
+
 `GET /paquetes`  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/paquetes' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 ---
@@ -84,13 +84,13 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/paquetes
 
 Este endpoint devuelve los paquetes activos disponibles para los usuarios en la aplicación móvil. Los paquetes son gestionados y habilitados por el encargado del call center.  
 
-**Endpoint:**  
+
 `GET /paquetes_app`  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/paquetes_app' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 ---
@@ -99,13 +99,13 @@ curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/paquetes
 
 Este endpoint retorna una lista de usuarios que tienen paquetes activos en cada sucursal. Es útil para identificar clientes activos en tiempo real.  
 
-**Endpoint:**  
+
 `GET /clientes_activos`  
 
 **Ejemplo:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/clientes_activos' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 
@@ -121,13 +121,13 @@ Este endpoint devolverá la información completa de un usuario específico iden
 **Endpoint:**  
 `GET /getUserPhone`  
 
-**Parámetros:**  
+
 - `telefono`: El número de teléfono del usuario (identificador único).  
 
 **Ejemplo de solicitud:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserPhone?telefono=+59169055412' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```
 
 ---
@@ -139,13 +139,13 @@ Este endpoint devolverá la información completa de un usuario específico iden
 **Endpoint:**  
 `GET /getUserEmail`  
 
-**Parámetros:**  
+
 - `correo`: El correo electrónico del usuario (identificador único).  
 
 **Ejemplo de solicitud:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserEmail?correo=ruddypazd@gmail.com' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```
 
 ---
@@ -157,13 +157,13 @@ Este endpoint devolverá la información completa de un usuario específico iden
 **Endpoint:**  
 `GET /getUserCi`  
 
-**Parámetros:**  
+
 - `ci`: La cédula de identidad del usuario (identificador único).  
 
 **Ejemplo de solicitud:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/getUserCi?ci=8943861' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```
 
 
@@ -189,13 +189,13 @@ Este endpoint genera un código QR que permite proceder con el pago de un paquet
   "nit": "8943861",
   "razon_social": "cocacola",
   "correos": ["alvarosiles1@gmail.com"]
-}
+
 ```  
 
 **Ejemplo de solicitud:**  
 ```bash
 curl -X POST 'https://calistenia.servisofts.com/images/rest/uplabsai/solicitud_compra' \
--H 'Authorization: Uplabsai123.' \
+-H 'Authorization: XXX' \
 -H 'Content-Type: application/json' \
 -d '{
   "version": "2.0.45",
@@ -251,13 +251,13 @@ Este endpoint permite verificar si un paquete ha sido pagado o aún está pendie
 **Endpoint:**  
 `GET /verificar_pago`  
 
-**Parámetros:**  
+
 - `qrid` *(string, requerido)*: Identificador único del código QR generado para el pago.  
 
 **Ejemplo de solicitud:**  
 ```bash
 curl --location 'https://calistenia.servisofts.com/images/rest/uplabsai/verificar_pago?qrid=25021301018000120133' \
---header 'Authorization: Uplabsai123.'
+--header 'Authorization: XXX'
 ```  
 
 **Ejemplo de respuesta:**  
