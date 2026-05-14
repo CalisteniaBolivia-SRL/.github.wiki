@@ -1,7 +1,7 @@
 
 ## Documentación de Endpoints de la API
 
-![image](https://github.com/user-attachments/assets/9655a17b-2e78-4157-a19d-858e22956c74)
+
 
 ### Configuración General  
 - **Base URL:** `https://calistenia.servisofts.com/images/rest/uplabsai/`  
