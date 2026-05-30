@@ -32,27 +32,35 @@ Todos los endpoints privados requieren el siguiente encabezado HTTP:
 Authorization: <TOKEN>
 ```
 
----
 
-## Endpoints Disponibles
+## 🌐 Base URL
 
-| Método | Endpoint                                                | Descripción                                                     |
-| ------ | ------------------------------------------------------- | --------------------------------------------------------------- |
-| GET    | `/rest/servisoftsai/help`                               | Verifica el estado y disponibilidad de la API.                  |
-| GET    | `/rest/servisoftsai/sucursales`                         | Obtiene el listado de sucursales registradas.                   |
-| GET    | `/rest/servisoftsai/paquetes`                           | Consulta los paquetes disponibles para caja.                    |
-| GET    | `/rest/servisoftsai/paquetes_app`                       | Consulta los paquetes disponibles para la aplicación móvil.     |
-| GET    | `/rest/servisoftsai/getUser?key_usuario={id}`           | Obtiene la información de un usuario mediante su identificador. |
-| GET    | `/rest/servisoftsai/getUserPhone?telefono={telefono}`   | Busca un usuario por número telefónico.                         |
-| GET    | `/rest/servisoftsai/getUserEmail?correo={correo}`       | Busca un usuario por correo electrónico.                        |
-| GET    | `/rest/servisoftsai/getUserCi?ci={ci}`                  | Busca un usuario por documento de identidad.                    |
-| GET    | `/rest/servisoftsai/clientes_activos`                   | Obtiene el listado de clientes con membresías activas.          |
-| GET    | `/rest/servisoftsai/usuarios`                           | Obtiene todos los usuarios registrados.                         |
-| GET    | `/rest/servisoftsai/comprobante?key_paquete_venta={id}` | Recupera el comprobante asociado a una venta.                   |
-| GET    | `/rest/servisoftsai/verificar_pago?qrid={qrid}`         | Verifica el estado de un pago mediante QR.                      |
-| POST   | `/rest/servisoftsai/solicitud_compra`                   | Genera una solicitud de compra y devuelve el QR de pago.        |
+| Entorno    | URL                                                   |
+| ---------- | ----------------------------------------------------- |
+| Producción | `https://calistenia.servisofts.com/rest/servisoftsai` |
 
 ---
+
+# 🚀 Endpoints
+
+| Método | Endpoint                              | Descripción                  | Ejemplo curl                                                                                                                                                |
+| ------ | ------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GET    | `/help`                               | Verifica estado del servicio | `curl https://calistenia.servisofts.com/rest/servisoftsai/help`                                                                                             |
+| GET    | `/sucursales`                         | Lista de sucursales          | `curl -H "Authorization: <TOKEN>" https://calistenia.servisofts.com/rest/servisoftsai/sucursales`                                                           |
+| GET    | `/paquetes`                           | Paquetes de caja             | `curl -H "Authorization: <TOKEN>" https://calistenia.servisofts.com/rest/servisoftsai/paquetes`                                                             |
+| GET    | `/paquetes_app`                       | Paquetes app móvil           | `curl -H "Authorization: <TOKEN>" https://calistenia.servisofts.com/rest/servisoftsai/paquetes_app`                                                         |
+| GET    | `/getUser?key_usuario={id}`           | Usuario por ID               | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/getUser?key_usuario=123"`                                            |
+| GET    | `/getUserPhone?telefono={telefono}`   | Usuario por teléfono         | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/getUserPhone?telefono=59170000000"`                                  |
+| GET    | `/getUserEmail?correo={correo}`       | Usuario por correo           | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/getUserEmail?correo=test@mail.com"`                                  |
+| GET    | `/getUserCi?ci={ci}`                  | Usuario por CI               | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/getUserCi?ci=1234567"`                                               |
+| GET    | `/clientes_activos`                   | Clientes activos             | `curl -H "Authorization: <TOKEN>" https://calistenia.servisofts.com/rest/servisoftsai/clientes_activos`                                                     |
+| GET    | `/usuarios`                           | Lista de usuarios            | `curl -H "Authorization: <TOKEN>" https://calistenia.servisofts.com/rest/servisoftsai/usuarios`                                                             |
+| GET    | `/comprobante?key_paquete_venta={id}` | Comprobante de venta         | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/comprobante?key_paquete_venta=123"`                                  |
+| GET    | `/verificar_pago?qrid={qrid}`         | Verifica pago QR             | `curl -H "Authorization: <TOKEN>" "https://calistenia.servisofts.com/rest/servisoftsai/verificar_pago?qrid=ABC123"`                                         |
+| POST   | `/solicitud_compra`                   | Genera solicitud de compra   | `curl -X POST -H "Authorization: <TOKEN>" -H "Content-Type: application/json" -d '{}' https://calistenia.servisofts.com/rest/servisoftsai/solicitud_compra` |
+
+---
+
 
 ## Formato de Respuesta
 
