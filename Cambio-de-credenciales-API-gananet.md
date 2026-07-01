@@ -19,7 +19,7 @@ El ingeniero Álvaro Siles fue asignado para recuperar la integración.
 
 1. **Obtener las credenciales de la cuenta Gananet de Calistenia Bolivia**:
    - La contadora Dayana nos proporcionó las credenciales: 
-     - Usuario: 197094
+     - Usuario: xxxx
      - Contraseña: xxxx
    - Al ingresar a la cuenta, no se pudo crear el perfil porque no era el usuario correcto.
 ![image](https://github.com/CalisteniaBolivia-SRL/.github/assets/61075383/9a835248-5da6-4667-b03b-0e62a4ba8a50)
